@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-21",
+  "edition": 1,
+  "generated_at": "2026-12-20T23:50:00-05:00",
+  "read_time_min": 6,
+  "headline": "The quiet story this week is AI that works before you ask. Anthropic's Duet lead shows ten real ways he uses it.",
+  "brief": [
+    {
+      "text": "Starting with its next Opus model, Anthropic will stop Claude from helping with core research on building language models (pretraining, architectures, scaling). Normal coding and business work is not affected.",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Anthropic"
+    },
+    {
+      "text": "OpenAI's GPT-Live-1.2 can talk and watch live video at the same time, then hand real tasks to a backend agent. It costs about $7.50 per hour of audio.",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "source": "AINews"
+    },
+    {
+      "text": "The Seedance 2.6 video model went live on Runway, Luma and Higgsfield on Dec 18, with sharper motion and camera moves that follow your direction.",
+      "url": "https://www.instagram.com/reel/DhG8ke5trXe/",
+      "source": "Luma"
+    },
+    {
+      "text": "Cohere released Transcribe 2 Nano, a small open model that transcribes on a Mac or iPhone. It could be a free, local transcription step for your Claude editing pipeline.",
+      "url": "https://www.youtube.com/watch?v=xS8Ff7uLJTE",
+      "source": "Sam Witteveen"
+    },
+    {
+      "text": "Every's first look at Google's Gemini Helium: cheap to run, but it needs more back-and-forth to get the job done.",
+      "url": "https://every.to/context-window/gemini-helium-is-light-on-cost-heavy-on-follow-up",
+      "source": "Every"
+    }
+  ],
+  "hero": "yt-0mBU9pch-SI",
+  "sections": [
+    {
+      "id": "build",
+      "title": "Build with AI",
+      "kicker": "Ideas you could use in your own setup this week",
+      "items": [
+        "yt-0mBU9pch-SI",
+        "yt-yRsUZweHg8c",
+        "yt-euDzOjfTXKI",
+        "x-2134680206749352047"
+      ]
+    },
+    {
+      "id": "craft",
+      "title": "Craft and taste",
+      "kicker": "Making things that feel made",
+      "items": [
+        "ig-DhMJ2kbPUd4",
+        "ig-DhGN1cqowZs"
+      ]
+    },
+    {
+      "id": "inner-game",
+      "title": "Inner game",
+      "kicker": "One line worth carrying today",
+      "items": [
+        "x-2134820567467643293"
+      ]
+    },
+    {
+      "id": "faith",
+      "title": "Faith",
+      "kicker": "The fourth Sunday of Advent",
+      "items": [
+        "yt-CvrAnS16-JA"
+      ]
+    },
+    {
+      "id": "stretch",
+      "title": "Stretch",
+      "kicker": "Outside your usual feed, on purpose",
+      "items": [
+        "pod-trih-733-dickens"
+      ]
+    }
+  ],
+  "items": {
+    "yt-0mBU9pch-SI": {
+      "id": "yt-0mBU9pch-SI",
+      "title": "I Lead Claude Duet. Here Are My 10 Favorite Use Cases | Karan Ahuja",
+      "creator": "Peter Yang",
+      "source": "Behind the Craft",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=0mBU9pch-SI",
+      "published": "2026-12-20",
+      "format": "watch",
+      "minutes": 38,
+      "logline": "Anthropic's product lead for Duet, its proactive work agent, walks through the real channels he runs his job and his home life on.",
+      "summary": "Karan Ahuja demos how Duet cuts about 400 notifications a day down to what matters, turns a voice-note brain dump into a working prototype, and finds and books user interviews. He also explains the test they use to keep a proactive agent helpful without becoming annoying, and how a restaurant owner runs 12 locations with it.",
+      "why_you": "You already run a Chief of Staff bot and Moneypenny. This is Anthropic's own take on the same idea, from someone who lives in it all day.",
+      "jump_to": [
+        {
+          "t": "3:49",
+          "label": "brain dump to working prototype"
+        },
+        {
+          "t": "9:35",
+          "label": "400 notifications down to the top few"
+        },
+        {
+          "t": "23:49",
+          "label": "proactive but not annoying"
+        }
+      ],
+      "tags": [
+        "agents",
+        "claude",
+        "duet"
+      ],
+      "stretch": false,
+      "score": 0.95
+    },
+    "yt-yRsUZweHg8c": {
+      "id": "yt-yRsUZweHg8c",
+      "title": "Your AI Agents Should Keep What They Learn When You Swap The Model",
+      "creator": "Nate B Jones",
+      "source": "AI News & Strategy Daily",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=yRsUZweHg8c",
+      "published": "2026-12-20",
+      "format": "watch",
+      "minutes": 14,
+      "logline": "Nobody knows which model will be best in 18 months, so own what your agents learn and keep it in memory you control.",
+      "summary": "Nate interviews Pete Johnson, MongoDB's field CTO for AI, on what he calls sovereign memory: agent knowledge that lives outside any one model so you can swap models freely. It includes a story about a big bank that only lets its best engineers teach its agents, and why most companies start with employee-facing AI before customer-facing AI.",
+      "why_you": "Your shared brain across Claude, Grok and Aside makes the same bet: own the memory, rent the model.",
+      "jump_to": [
+        {
+          "t": "2:19",
+          "label": "sovereign memory"
+        },
+        {
+          "t": "6:35",
+          "label": "the bank that only lets top engineers teach agents"
+        }
+      ],
+      "tags": [
+        "agents",
+        "memory"
+      ],
+      "stretch": false,
+      "score": 0.88
+    },
+    "yt-euDzOjfTXKI": {
+      "id": "yt-euDzOjfTXKI",
+      "title": "This Is The Best Claude Video Editing Workflow (STEAL IT)",
+      "creator": "Sharbel A.",
+      "source": "YouTube",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=euDzOjfTXKI",
+      "published": "2026-12-20",
+      "format": "watch",
+      "minutes": 11,
+      "logline": "An agency owner shows the Claude Code skill that now edits every video he posts, and gives the whole skill away on GitHub.",
+      "summary": "His editors wanted to quadruple their rates, so he built a four-part editing skill: clean cuts, a transcription model that lines up every word, graphics and B-roll tied to timestamps so they move with the cut, and a final pass. He is honest about what still breaks, like a chair squeak being read as speech, and says a full edit runs 8 to 10 hours in the background.",
+      "why_you": "A direct comparison for your ai-video-editing skill. His version is free on GitHub, so it is worth a side-by-side with yours.",
+      "jump_to": [
+        {
+          "t": "3:36",
+          "label": "the four parts of the skill"
+        },
+        {
+          "t": "8:43",
+          "label": "what it still gets wrong"
+        }
+      ],
+      "tags": [
+        "claude code",
+        "video editing",
+        "skills"
+      ],
+      "stretch": false,
+      "score": 0.84
+    },
+    "x-2134680206749352047": {
+      "id": "x-2134680206749352047",
+      "title": "whenever you find yourself correcting your agent, tell it to \"shift left\"",
+      "creator": "@poteto",
+      "source": "X",
+      "platform": "x",
+      "url": "https://x.com/poteto/status/2134680206749352047",
+      "published": "2026-12-20",
+      "format": "read",
+      "minutes": 1,
+      "logline": "A two-word habit for agents: when you correct one, tell it to shift left and fix the cause upstream so the mistake does not come back.",
+      "summary": "\"Shift left\" is a software idea: catch problems earlier in the process instead of at the end. Applied to agents, it means asking the agent to put the fix into its rules, skills or checks, not just patch today's output. The post passed 12,000 likes in a day, which says a lot of builders feel the same pain.",
+      "why_you": "This is your auto-improvement skill in two words. Worth adding as a standing instruction.",
+      "tags": [
+        "agents",
+        "prompting"
+      ],
+      "stretch": false,
+      "score": 0.8
+    },
+    "ig-DhMJ2kbPUd4": {
+      "id": "ig-DhMJ2kbPUd4",
+      "title": "YouTube strategy hasn't changed in 10 years",
+      "creator": "Matt D'Avella",
+      "source": "Instagram",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DhMJ2kbPUd4/",
+      "published": "2026-12-21",
+      "format": "watch",
+      "minutes": 3,
+      "logline": "Matt D'Avella pushes back on the outlier playbook: find what popped in another niche, copy it into yours. He argues the opening now is originality.",
+      "summary": "He says most strategists he has hired run the same play of titles, thumbnails, retention and copied outliers, and that it is making channels look alike. He and Nat, a brand strategist, are starting one-on-one channel strategy work, so this is also an ad for that. The argument stands on its own.",
+      "why_you": "A direct challenge to the outlier method your weekly content strategist runs on. Worth thinking about before your Monday ideas.",
+      "tags": [
+        "youtube",
+        "originality",
+        "personal brand"
+      ],
+      "stretch": false,
+      "score": 0.78
+    },
+    "ig-DhGN1cqowZs": {
+      "id": "ig-DhGN1cqowZs",
+      "title": "Costa Verde by Léo Cannone",
+      "creator": "Runway",
+      "source": "Instagram",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DhGN1cqowZs/",
+      "published": "2026-12-18",
+      "format": "watch",
+      "minutes": 1,
+      "logline": "A filmmaker rebuilds childhood moments he never had a photo of as home video, and lets a giant, a mermaid and a dragon wander in.",
+      "summary": "Léo Cannone's Costa Verde, made with New Forest Film, was a Film Honoree at Runway's 2026 AI Festival. It uses AI for memory and warmth instead of spectacle. Submissions for the 2027 festival are open until April 5, 2027.",
+      "why_you": "Proof that AI film can feel personal and made, the line Zoë Yasemin draws in the essays you always finish.",
+      "tags": [
+        "ai film",
+        "craft"
+      ],
+      "stretch": false,
+      "score": 0.74
+    },
+    "x-2134820567467643293": {
+      "id": "x-2134820567467643293",
+      "title": "The people whose judgment you fear already don't think you're impressive",
+      "creator": "Alex Hormozi",
+      "source": "X",
+      "platform": "x",
+      "url": "https://x.com/AlexHormozi/status/2134820567467643293",
+      "published": "2026-12-21",
+      "format": "read",
+      "minutes": 1,
+      "logline": "The people you are trying to impress will always compare you to who you used to be. Once you see that, you are free.",
+      "summary": "Hormozi's point is that some people will never update their picture of you, so performing for them is a losing game. The freedom comes from dropping the audience, not from winning it over.",
+      "why_you": "Pairs with The Big Leap and Daring Greatly, the books where you highlighted this idea most.",
+      "tags": [
+        "inner game",
+        "courage"
+      ],
+      "stretch": false,
+      "score": 0.7
+    },
+    "yt-CvrAnS16-JA": {
+      "id": "yt-CvrAnS16-JA",
+      "title": "Advent Visual Podcast: Love",
+      "creator": "BibleProject",
+      "source": "BibleProject",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=CvrAnS16-JA",
+      "published": "2026-12-20",
+      "format": "watch",
+      "minutes": 32,
+      "logline": "The last of BibleProject's Advent conversations: why the early church picked an obscure Greek word, agape, for the love Jesus showed.",
+      "summary": "Tim Mackie and Jon Collins trace love from the Hebrew Bible, where it means loyalty to God and practical care for the vulnerable, to the way Jesus turned it upside down: love that does not ask who can help me rise. It closes on the idea that we love because we were loved first.",
+      "why_you": "The fourth Sunday of Advent, and it fits the formation reading you did on sabbatical this year.",
+      "jump_to": [
+        {
+          "t": "17:41",
+          "label": "Luke 6 and what was radical about Jesus on love"
+        },
+        {
+          "t": "26:19",
+          "label": "we love because he loved us first"
+        }
+      ],
+      "tags": [
+        "faith",
+        "advent"
+      ],
+      "stretch": false,
+      "score": 0.7
+    },
+    "pod-trih-733-dickens": {
+      "id": "pod-trih-733-dickens",
+      "title": "733. Dickens: How He Became Britain's Greatest Writer (Part 1)",
+      "creator": "Tom Holland and Dominic Sandbrook",
+      "source": "The Rest Is History",
+      "platform": "podcast",
+      "url": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT7965241801.mp3",
+      "published": "2026-12-21",
+      "format": "listen",
+      "minutes": 80,
+      "logline": "How a debt-ridden family and a childhood in a factory became the raw material for Oliver Twist and the rest.",
+      "summary": "Two historians tell the story of Dickens's early life: his father's debts, the episodes that ended up in his novels, his first hits and his marriage. It is part one of a series, landing in the week of A Christmas Carol.",
+      "why_you": "Your stretch pick: a master storyteller's origin story, long enough for a few gym sessions.",
+      "tags": [
+        "history",
+        "storytelling"
+      ],
+      "stretch": true,
+      "score": 0.66
+    }
+  },
+  "skip": [
+    {
+      "text": "The wave of near-identical \"I accessed Seedance 2.6 through Dreamina MCP in Codex\" posts",
+      "why": "At least six accounts posted the same script within hours, which reads like a paid campaign. The real news is one line in the brief.",
+      "url": "https://x.com/AiWithBDN/status/2134524187285000520"
+    },
+    {
+      "text": "\"ChatGPT 6.3 persistent mode is GOD LIKE\" and the \"your phone isn't safe\" Astra panic",
+      "why": "Hype and fear framing around one feature. If persistent agents matter to you, Duet above is the grounded version.",
+      "url": "https://x.com/AlexFinn/status/2134501006142820436"
+    },
+    {
+      "text": "\"AI Is About to Go Insane (6 Predictions for 2027)\"",
+      "why": "Predictions with no workflow attached. Nothing in it changes what you do on Monday.",
+      "url": "https://www.youtube.com/watch?v=Uw8L2R6Mrbo"
+    }
+  ],
+  "from_your_library": {
+    "quote": "If more information was the answer, we'd all be billionaires with perfect abs.",
+    "book": "12 Quotes That I'm Pretty Sure Are True",
+    "author": "Peyton Welch",
+    "year": 2026,
+    "note": "",
+    "connects_to": "x-2134680206749352047"
+  },
+  "stats": {
+    "scanned": 94,
+    "kept": 9,
+    "sources": 140
+  }
+}

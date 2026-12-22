@@ -1,47 +1,60 @@
 {
-  "date": "2026-12-21",
-  "edition": 1,
-  "generated_at": "2026-12-20T23:50:00-05:00",
-  "read_time_min": 6,
-  "headline": "The quiet story this week is AI that works before you ask. Anthropic's Duet lead shows ten real ways he uses it.",
+  "date": "2026-12-22",
+  "edition": 2,
+  "generated_at": "2026-12-22T06:25:00-05:00",
+  "read_time_min": 7,
+  "headline": "Claude Opus 5.6 is out at the same price. The people who tested it all week agree: a great builder that still needs your taste.",
   "brief": [
     {
-      "text": "Starting with its next Opus model, Anthropic will stop Claude from helping with core research on building language models (pretraining, architectures, scaling). Normal coding and business work is not affected.",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "text": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same prices as before ($4/$20 and $2/$10 per million tokens). Both are much better at visual work, 3D and front-end, and Sonnet 5.6 is now the default on the free plan.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "source": "Anthropic"
     },
     {
-      "text": "OpenAI's GPT-Live-1.2 can talk and watch live video at the same time, then hand real tasks to a backend agent. It costs about $7.50 per hour of audio.",
-      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
-      "source": "AINews"
+      "text": "Usage limits are up to 2x on eligible paid Claude plans from Dec 21 to Jan 3. A good window for the long agent jobs you have been putting off.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Anthropic"
     },
     {
-      "text": "The Seedance 2.6 video model went live on Runway, Luma and Higgsfield on Dec 18, with sharper motion and camera moves that follow your direction.",
-      "url": "https://www.instagram.com/reel/DhG8ke5trXe/",
+      "text": "Claude Code v2.1.354 makes 5.6 the default and starts effort at medium. Saved effort and auto-compact settings do not carry over, so set them again with /effort and /autocompact on your agents.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "source": "Claude Code releases"
+    },
+    {
+      "text": "OpenAI opened Voyager, a partner program that gives select companies early access to GPT-Ada, a new frontier model. Partners include AMD, Shopify, Epic Games and Higgsfield. Not something you can use yet.",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI"
+    },
+    {
+      "text": "Notion added an AI Command Center under Settings, Notion AI: see your workspace's AI spend, pick which models are available and set credit limits.",
+      "url": "https://x.com/NotionHQ/status/2135143326546624666",
+      "source": "Notion on X"
+    },
+    {
+      "text": "Luma Build is in beta: describe a creative tool you want and Luma's agents build it, no coding.",
+      "url": "https://www.instagram.com/reel/DhN4tMzNr62/",
       "source": "Luma"
-    },
-    {
-      "text": "Cohere released Transcribe 2 Nano, a small open model that transcribes on a Mac or iPhone. It could be a free, local transcription step for your Claude editing pipeline.",
-      "url": "https://www.youtube.com/watch?v=xS8Ff7uLJTE",
-      "source": "Sam Witteveen"
-    },
-    {
-      "text": "Every's first look at Google's Gemini Helium: cheap to run, but it needs more back-and-forth to get the job done.",
-      "url": "https://every.to/context-window/gemini-helium-is-light-on-cost-heavy-on-follow-up",
-      "source": "Every"
     }
   ],
-  "hero": "yt-0mBU9pch-SI",
+  "hero": "pod-howiai-opus-56-review",
   "sections": [
     {
       "id": "build",
       "title": "Build with AI",
-      "kicker": "Ideas you could use in your own setup this week",
+      "kicker": "What the new Claude is actually good for",
       "items": [
-        "yt-0mBU9pch-SI",
-        "yt-yRsUZweHg8c",
-        "yt-euDzOjfTXKI",
-        "x-2134680206749352047"
+        "pod-howiai-opus-56-review",
+        "x-2135109365401309225",
+        "rd-machines-i-built-in-my-sleep"
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business and sales",
+      "kicker": "Your buyers, and how to talk to them",
+      "items": [
+        "x-2135092419465244883",
+        "ig-DhLbVqTgkGs"
       ]
     },
     {
@@ -49,24 +62,23 @@
       "title": "Craft and taste",
       "kicker": "Making things that feel made",
       "items": [
-        "ig-DhMJ2kbPUd4",
-        "ig-DhGN1cqowZs"
+        "yt-yrK4eZoKUGw"
       ]
     },
     {
       "id": "inner-game",
       "title": "Inner game",
-      "kicker": "One line worth carrying today",
+      "kicker": "Ambition and what it costs",
       "items": [
-        "x-2134820567467643293"
+        "pod-cal-newport-buffett-deep-work"
       ]
     },
     {
       "id": "faith",
       "title": "Faith",
-      "kicker": "The fourth Sunday of Advent",
+      "kicker": "Christmas week",
       "items": [
-        "yt-CvrAnS16-JA"
+        "pod-keller-fathers-of-jesus"
       ]
     },
     {
@@ -74,267 +86,252 @@
       "title": "Stretch",
       "kicker": "Outside your usual feed, on purpose",
       "items": [
-        "pod-trih-733-dickens"
+        "rd-in-praise-of-inefficiency"
       ]
     }
   ],
   "items": {
-    "yt-0mBU9pch-SI": {
-      "id": "yt-0mBU9pch-SI",
-      "title": "I Lead Claude Duet. Here Are My 10 Favorite Use Cases | Karan Ahuja",
-      "creator": "Peter Yang",
-      "source": "Behind the Craft",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=0mBU9pch-SI",
-      "published": "2026-12-20",
-      "format": "watch",
-      "minutes": 38,
-      "logline": "Anthropic's product lead for Duet, its proactive work agent, walks through the real channels he runs his job and his home life on.",
-      "summary": "Karan Ahuja demos how Duet cuts about 400 notifications a day down to what matters, turns a voice-note brain dump into a working prototype, and finds and books user interviews. He also explains the test they use to keep a proactive agent helpful without becoming annoying, and how a restaurant owner runs 12 locations with it.",
-      "why_you": "You already run a Chief of Staff bot and Moneypenny. This is Anthropic's own take on the same idea, from someone who lives in it all day.",
-      "jump_to": [
+    "pod-howiai-opus-56-review": {
+      "id": "pod-howiai-opus-56-review",
+      "title": "My honest Opus 5.6 and Sonnet 5.6 review",
+      "creator": "Claire Vo",
+      "source": "How I AI (Lenny's Newsletter)",
+      "platform": "podcast",
+      "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+      "also_on": [
         {
-          "t": "3:49",
-          "label": "brain dump to working prototype"
+          "source": "YouTube",
+          "url": "https://youtu.be/7ID1BI4H1wM"
         },
         {
-          "t": "9:35",
-          "label": "400 notifications down to the top few"
-        },
-        {
-          "t": "23:49",
-          "label": "proactive but not annoying"
+          "source": "Spotify",
+          "url": "https://podcasters.spotify.com/pod/show/pen-name/episodes/My-honest-Opus-5-6-and-Sonnet-5-6-review-e3uoumc"
         }
       ],
+      "published": "2026-12-21",
+      "format": "listen",
+      "minutes": 42,
+      "logline": "Claire Vo ran Opus 5.6 and Sonnet 5.6 on real business work for a week and found great code with weak product taste.",
+      "summary": "Opus 5.6 one-shot her own Devin-style coding agent for $0.14 a run and worked alone for 12 hours, but also rewrote 27 courses before checking in. Sonnet 5.6 took over most of her everyday Opus work at half the price. The prompting fixes start at 35:00 in the video, including the overnight prompt she caps at $15.",
+      "why_you": "Your Claude Code agents move to 5.6 on their next update. This tells you which jobs to keep on Opus, which to hand to Sonnet, and where your taste still has to step in.",
       "tags": [
-        "agents",
         "claude",
-        "duet"
+        "agents",
+        "models"
       ],
       "stretch": false,
-      "score": 0.95
+      "score": 0.93
     },
-    "yt-yRsUZweHg8c": {
-      "id": "yt-yRsUZweHg8c",
-      "title": "Your AI Agents Should Keep What They Learn When You Swap The Model",
-      "creator": "Nate B Jones",
-      "source": "AI News & Strategy Daily",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=yRsUZweHg8c",
-      "published": "2026-12-20",
-      "format": "watch",
-      "minutes": 14,
-      "logline": "Nobody knows which model will be best in 18 months, so own what your agents learn and keep it in memory you control.",
-      "summary": "Nate interviews Pete Johnson, MongoDB's field CTO for AI, on what he calls sovereign memory: agent knowledge that lives outside any one model so you can swap models freely. It includes a story about a big bank that only lets its best engineers teach its agents, and why most companies start with employee-facing AI before customer-facing AI.",
-      "why_you": "Your shared brain across Claude, Grok and Aside makes the same bet: own the memory, rent the model.",
-      "jump_to": [
-        {
-          "t": "2:19",
-          "label": "sovereign memory"
-        },
-        {
-          "t": "6:35",
-          "label": "the bank that only lets top engineers teach agents"
-        }
-      ],
+    "x-2135109365401309225": {
+      "id": "x-2135109365401309225",
+      "title": "The snippet I add to Opus 5.6 prompts for higher quality one-shots",
+      "creator": "Alex Albert",
+      "source": "X",
+      "platform": "x",
+      "url": "https://x.com/alexalbert__/status/2135109365401309225",
+      "published": "2026-12-21",
+      "format": "read",
+      "minutes": 1,
+      "logline": "An Anthropic researcher shares the paragraph he adds to Opus 5.6 prompts to get work a professional would respect.",
+      "summary": "It tells the model to study real references, get a rough version working end to end, then spend most of its time looking at what it made: render, zoom in, check frames for flicker, fix the worst thing, look again. When it thinks it is done, a fresh subagent critiques it like a picky expert before a second full pass, and it ends by saying what is still weak.",
+      "why_you": "Written for 3D and video, so it drops almost straight into your ai-video-editing skill as the review pass.",
       "tags": [
-        "agents",
-        "memory"
+        "prompting",
+        "claude",
+        "video"
       ],
       "stretch": false,
       "score": 0.88
     },
-    "yt-euDzOjfTXKI": {
-      "id": "yt-euDzOjfTXKI",
-      "title": "This Is The Best Claude Video Editing Workflow (STEAL IT)",
-      "creator": "Sharbel A.",
-      "source": "YouTube",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=euDzOjfTXKI",
-      "published": "2026-12-20",
-      "format": "watch",
+    "rd-machines-i-built-in-my-sleep": {
+      "id": "rd-machines-i-built-in-my-sleep",
+      "title": "Machines I Built in My Sleep",
+      "creator": "Ethan Mollick",
+      "source": "One Useful Thing",
+      "platform": "substack",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "published": "2026-12-21",
+      "format": "read",
       "minutes": 11,
-      "logline": "An agency owner shows the Claude Code skill that now edits every video he posts, and gives the whole skill away on GitHub.",
-      "summary": "His editors wanted to quadruple their rates, so he built a four-part editing skill: clean cuts, a transcription model that lines up every word, graphics and B-roll tied to timestamps so they move with the cut, and a final pass. He is honest about what still breaks, like a chair squeak being read as speech, and says a full edit runs 8 to 10 hours in the background.",
-      "why_you": "A direct comparison for your ai-video-editing skill. His version is free on GitHub, so it is worth a side-by-side with yours.",
-      "jump_to": [
-        {
-          "t": "3:36",
-          "label": "the four parts of the skill"
-        },
-        {
-          "t": "8:43",
-          "label": "what it still gets wrong"
-        }
-      ],
+      "logline": "Ethan Mollick shows what Opus 5.6 built while he slept, from a 49-minute film made only in code to a research paper.",
+      "summary": "The film, a version of The Call of Cthulhu, took 87,000 lines of code, and the AI chose never to show a face because it could not draw one well. He also had Claude attempt 5,327 computer tasks across 806 jobs: 52% of ordinary work came back ready to use, but only 11% of the hardest versions. His point is that expertise and taste now decide whether a project gets finished.",
+      "why_you": "The film section is the honest picture of AI filmmaking: impressive, and still a director's job. His closing challenge is worth doing over the break: one ambitious job you know well enough to judge.",
       "tags": [
-        "claude code",
-        "video editing",
-        "skills"
+        "ai film",
+        "agents",
+        "taste"
       ],
       "stretch": false,
-      "score": 0.84
+      "score": 0.86,
+      "reader_url": "https://read.readwise.io/read/01maepw0mk7w27qx1qbm7tfsq2"
     },
-    "x-2134680206749352047": {
-      "id": "x-2134680206749352047",
-      "title": "whenever you find yourself correcting your agent, tell it to \"shift left\"",
-      "creator": "@poteto",
+    "x-2135092419465244883": {
+      "id": "x-2135092419465244883",
+      "title": "Notes from a dinner with 30 enterprise CMOs on AI",
+      "creator": "Alex Lieberman",
       "source": "X",
       "platform": "x",
-      "url": "https://x.com/poteto/status/2134680206749352047",
-      "published": "2026-12-20",
+      "url": "https://x.com/businessbarista/status/2135092419465244883",
+      "published": "2026-12-21",
       "format": "read",
-      "minutes": 1,
-      "logline": "A two-word habit for agents: when you correct one, tell it to shift left and fix the cause upstream so the mistake does not come back.",
-      "summary": "\"Shift left\" is a software idea: catch problems earlier in the process instead of at the end. Applied to agents, it means asking the agent to put the fix into its rules, skills or checks, not just patch today's output. The post passed 12,000 likes in a day, which says a lot of builders feel the same pain.",
-      "why_you": "This is your auto-improvement skill in two words. Worth adding as a standing instruction.",
+      "minutes": 3,
+      "logline": "Morning Brew's cofounder shares his notes from a dinner with 30 enterprise CMOs on how AI is changing their jobs.",
+      "summary": "The themes: a \"relevance barbell\" of full AI adoption plus very human, in-person work; nostalgia and anti-slop work as a quick way to earn trust; creative engines running thousands of ad variations, and the brand-safety fights that follow. He also flags marketing to buyer-side agents and measuring results when nobody clicks through from search.",
+      "why_you": "These are the people who buy Chalant's films. Notes 1 and 11 make the case for made-by-people work in their own words.",
       "tags": [
-        "agents",
-        "prompting"
+        "marketing",
+        "cmo",
+        "chalant"
       ],
       "stretch": false,
       "score": 0.8
     },
-    "ig-DhMJ2kbPUd4": {
-      "id": "ig-DhMJ2kbPUd4",
-      "title": "YouTube strategy hasn't changed in 10 years",
-      "creator": "Matt D'Avella",
+    "ig-DhLbVqTgkGs": {
+      "id": "ig-DhLbVqTgkGs",
+      "title": "Say what you actually think on sales calls",
+      "creator": "Chris Do",
       "source": "Instagram",
       "platform": "instagram",
-      "url": "https://www.instagram.com/reel/DhMJ2kbPUd4/",
-      "published": "2026-12-21",
-      "format": "watch",
-      "minutes": 3,
-      "logline": "Matt D'Avella pushes back on the outlier playbook: find what popped in another niche, copy it into yours. He argues the opening now is originality.",
-      "summary": "He says most strategists he has hired run the same play of titles, thumbnails, retention and copied outliers, and that it is making channels look alike. He and Nat, a brand strategist, are starting one-on-one channel strategy work, so this is also an ad for that. The argument stands on its own.",
-      "why_you": "A direct challenge to the outlier method your weekly content strategist runs on. Worth thinking about before your Monday ideas.",
+      "url": "https://www.instagram.com/reel/DhLbVqTgkGs/",
+      "published": "2026-12-20",
+      "format": "read",
+      "minutes": 1,
+      "logline": "Chris Do on the sales-call change that worked for him: stop presenting and hoping, start asking the direct questions.",
+      "summary": "His coach told him to show up as a peer, not a vendor asking for approval. The four questions he now asks: What happens if you do nothing? Who else has to say yes? What have you set aside to solve this? Why now? His line: hope is not a sales strategy, it is neediness with good manners.",
+      "why_you": "Four questions to bring to your next Chalant scoping call, before you build the budget.",
       "tags": [
-        "youtube",
-        "originality",
-        "personal brand"
+        "sales",
+        "agency"
       ],
       "stretch": false,
-      "score": 0.78
+      "score": 0.72
     },
-    "ig-DhGN1cqowZs": {
-      "id": "ig-DhGN1cqowZs",
-      "title": "Costa Verde by Léo Cannone",
-      "creator": "Runway",
-      "source": "Instagram",
-      "platform": "instagram",
-      "url": "https://www.instagram.com/reel/DhGN1cqowZs/",
-      "published": "2026-12-18",
+    "yt-yrK4eZoKUGw": {
+      "id": "yt-yrK4eZoKUGw",
+      "title": "How Lynch Made 10,191 Look Suspiciously Like 1890",
+      "creator": "wolfcrow",
+      "source": "YouTube",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=yrK4eZoKUGw",
+      "published": "2026-12-21",
       "format": "watch",
-      "minutes": 1,
-      "logline": "A filmmaker rebuilds childhood moments he never had a photo of as home video, and lets a giant, a mermaid and a dragon wander in.",
-      "summary": "Léo Cannone's Costa Verde, made with New Forest Film, was a Film Honoree at Runway's 2026 AI Festival. It uses AI for memory and warmth instead of spectacle. Submissions for the 2027 festival are open until April 5, 2027.",
-      "why_you": "Proof that AI film can feel personal and made, the line Zoë Yasemin draws in the essays you always finish.",
+      "minutes": 9,
+      "logline": "How Lynch's Dune crew made the year 10,191 look Victorian, from a lamp in front of the lens to the sandworm's sound.",
+      "summary": "Cinematographer Freddie Francis used a Lightflex, a lamp shining onto glass in front of the lens, to lift shadows shot by shot and tint them warm to match the desert sky. Each of the four planets got its own textures and costumes so you know where you are at a glance, and the sandworm sound was sand dragged over plexiglass and slowed down.",
+      "why_you": "A short lesson in building a look from constraints, the same problem as making a brand film feel like nobody else's.",
+      "jump_to": [
+        {
+          "t": "1:07",
+          "label": "the Lightflex trick for shadows"
+        },
+        {
+          "t": "2:09",
+          "label": "four planets you can tell apart at a glance"
+        },
+        {
+          "t": "7:20",
+          "label": "building the sound of the worm"
+        }
+      ],
+      "thumbnail": "https://i2.ytimg.com/vi/yrK4eZoKUGw/hqdefault.jpg",
       "tags": [
-        "ai film",
-        "craft"
+        "cinematography",
+        "film language"
       ],
       "stretch": false,
       "score": 0.74
     },
-    "x-2134820567467643293": {
-      "id": "x-2134820567467643293",
-      "title": "The people whose judgment you fear already don't think you're impressive",
-      "creator": "Alex Hormozi",
-      "source": "X",
-      "platform": "x",
-      "url": "https://x.com/AlexHormozi/status/2134820567467643293",
+    "pod-cal-newport-buffett-deep-work": {
+      "id": "pod-cal-newport-buffett-deep-work",
+      "title": "On Warren Buffet and Deep Work",
+      "creator": "Cal Newport",
+      "source": "The Cal Newport Show",
+      "platform": "podcast",
+      "url": "https://pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/traffic.megaphone.fm/BVLLC7205509853.mp3",
       "published": "2026-12-21",
-      "format": "read",
-      "minutes": 1,
-      "logline": "The people you are trying to impress will always compare you to who you used to be. Once you see that, you are free.",
-      "summary": "Hormozi's point is that some people will never update their picture of you, so performing for them is a losing game. The freedom comes from dropping the audience, not from winning it over.",
-      "why_you": "Pairs with The Big Leap and Daring Greatly, the books where you highlighted this idea most.",
+      "format": "listen",
+      "minutes": 85,
+      "logline": "Cal Newport and Brad Stulberg on what Buffett's single-minded focus cost him, and how to find depth without paying that price.",
+      "summary": "After Buffett's death at 96, press coverage showed how much his intense focus cost other parts of his life. Cal and Brad Stulberg talk through their own struggles with the right mix of ambition and balance. The Buffett part is the first 15 minutes; the rest is listener questions.",
+      "why_you": "You highlighted Slow Productivity and Living Life Backward this year. This asks the same question about one of the most admired focused lives there is.",
       "tags": [
-        "inner game",
-        "courage"
+        "deep work",
+        "ambition",
+        "balance"
       ],
       "stretch": false,
       "score": 0.7
     },
-    "yt-CvrAnS16-JA": {
-      "id": "yt-CvrAnS16-JA",
-      "title": "Advent Visual Podcast: Love",
-      "creator": "BibleProject",
-      "source": "BibleProject",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=CvrAnS16-JA",
-      "published": "2026-12-20",
-      "format": "watch",
-      "minutes": 32,
-      "logline": "The last of BibleProject's Advent conversations: why the early church picked an obscure Greek word, agape, for the love Jesus showed.",
-      "summary": "Tim Mackie and Jon Collins trace love from the Hebrew Bible, where it means loyalty to God and practical care for the vulnerable, to the way Jesus turned it upside down: love that does not ask who can help me rise. It closes on the idea that we love because we were loved first.",
-      "why_you": "The fourth Sunday of Advent, and it fits the formation reading you did on sabbatical this year.",
-      "jump_to": [
-        {
-          "t": "17:41",
-          "label": "Luke 6 and what was radical about Jesus on love"
-        },
-        {
-          "t": "26:19",
-          "label": "we love because he loved us first"
-        }
-      ],
+    "pod-keller-fathers-of-jesus": {
+      "id": "pod-keller-fathers-of-jesus",
+      "title": "The Fathers of Jesus",
+      "creator": "Timothy Keller",
+      "source": "Gospel in Life",
+      "platform": "podcast",
+      "url": "http://podcast.gospelinlife.com/e/the-fathers-of-jesus/",
+      "published": "2026-12-21",
+      "format": "listen",
+      "minutes": 36,
+      "logline": "A Tim Keller Advent sermon on Joseph, a man faithful to the law without being harsh, and what his dream revealed.",
+      "summary": "Keller starts with Joseph's character: he keeps God's law but refuses to shame Mary, and plans to end the engagement quietly. Then the angel's message points to who Jesus is, what he came to teach, and his authority. Preached at Redeemer in 2014 on Matthew 1:18-25.",
+      "why_you": "Christmas week, and Joseph is the figure the season usually skips. Thoughtful and about the length of a drive.",
       "tags": [
         "faith",
         "advent"
       ],
       "stretch": false,
-      "score": 0.7
+      "score": 0.66
     },
-    "pod-trih-733-dickens": {
-      "id": "pod-trih-733-dickens",
-      "title": "733. Dickens: How He Became Britain's Greatest Writer (Part 1)",
-      "creator": "Tom Holland and Dominic Sandbrook",
-      "source": "The Rest Is History",
-      "platform": "podcast",
-      "url": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT7965241801.mp3",
-      "published": "2026-12-21",
-      "format": "listen",
-      "minutes": 80,
-      "logline": "How a debt-ridden family and a childhood in a factory became the raw material for Oliver Twist and the rest.",
-      "summary": "Two historians tell the story of Dickens's early life: his father's debts, the episodes that ended up in his novels, his first hits and his marriage. It is part one of a series, landing in the week of A Christmas Carol.",
-      "why_you": "Your stretch pick: a master storyteller's origin story, long enough for a few gym sessions.",
+    "rd-in-praise-of-inefficiency": {
+      "id": "rd-in-praise-of-inefficiency",
+      "title": "In Praise of Inefficiency",
+      "creator": "Kevin Kelly",
+      "source": "The Technium",
+      "platform": "article",
+      "url": "https://kk.org/thetechnium/in-praise-of-inefficiency/",
+      "published": "2026-12-22",
+      "format": "read",
+      "minutes": 5,
+      "logline": "Kevin Kelly argues creativity needs waste: about a third of your time should go to experiments that will probably fail.",
+      "summary": "New things rarely arrive in one shot, so detours, dead ends and junk are the price of finding them. He calls it the creativity tax and pays it by making something cool and useless every day. Optimize two thirds, explore one third, and explore before you optimize.",
+      "why_you": "A counterweight to a day of one-shot AI demos, from someone who has watched tech for decades. It fits the doing-less thread in your reading.",
       "tags": [
-        "history",
-        "storytelling"
+        "creativity",
+        "doing less"
       ],
       "stretch": true,
-      "score": 0.66
+      "score": 0.68,
+      "reader_url": "https://read.readwise.io/read/01maepw25jn8dn676f7tqgzgmm"
     }
   },
   "skip": [
     {
-      "text": "The wave of near-identical \"I accessed Seedance 2.6 through Dreamina MCP in Codex\" posts",
-      "why": "At least six accounts posted the same script within hours, which reads like a paid campaign. The real news is one line in the brief.",
-      "url": "https://x.com/AiWithBDN/status/2134524187285000520"
+      "text": "Higgsfield's flood of \"one prompt, AAA game\" demos",
+      "why": "More than ten posts in one day across X and Instagram, all selling its MCP and GPUs. Mollick's piece shows the same abilities with the real costs and flaws.",
+      "url": "https://x.com/higgsfield_ai/status/2135126951614689371"
     },
     {
-      "text": "\"ChatGPT 6.3 persistent mode is GOD LIKE\" and the \"your phone isn't safe\" Astra panic",
-      "why": "Hype and fear framing around one feature. If persistent agents matter to you, Duet above is the grounded version.",
-      "url": "https://x.com/AlexFinn/status/2134501006142820436"
+      "text": "The #DeClaude boycott calls",
+      "why": "The new safeguards cover bio, cyber, cryptography and a narrow slice of AI research (LLM pretraining). Your coding, video and business agents are not affected, and the 5.5 models stay available.",
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-Anthropic-Wont-Let-You-Use-Its-Most-Powerful-Claude-e3uopn9"
     },
     {
-      "text": "\"AI Is About to Go Insane (6 Predictions for 2027)\"",
-      "why": "Predictions with no workflow attached. Nothing in it changes what you do on Monday.",
-      "url": "https://www.youtube.com/watch?v=Uw8L2R6Mrbo"
+      "text": "Two-hour \"Opus 5.6 is the scariest model ever\" live streams",
+      "why": "First reactions with no workflow at the end. Claire Vo's tested week covers the same ground in 42 minutes.",
+      "url": "https://www.youtube.com/watch?v=VXsC700A3RM"
     }
   ],
   "from_your_library": {
-    "quote": "If more information was the answer, we'd all be billionaires with perfect abs.",
-    "book": "12 Quotes That I'm Pretty Sure Are True",
-    "author": "Peyton Welch",
+    "quote": "Discernment is not knowing the difference between right and wrong. It is knowing the difference between right and almost right.",
+    "book": "The Difference Discernment Makes",
+    "author": "J.D. Tyler (quoting Charles Spurgeon)",
     "year": 2026,
     "note": "",
-    "connects_to": "x-2134680206749352047"
+    "connects_to": "pod-howiai-opus-56-review"
   },
   "stats": {
-    "scanned": 94,
+    "scanned": 148,
     "kept": 9,
-    "sources": 140
+    "sources": 142
   }
 }

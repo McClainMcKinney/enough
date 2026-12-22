@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2F0EA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="Enough">
+<meta name="description" content="9 picks for Tuesday.">
+<title>Enough. No. 2, Tue, Dec 22</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%231C1B18%22%2F%3E%3Ctext%20x%3D%2214%22%20y%3D%2247%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2242%22%20fill%3D%22%23F2F0EA%22%3EE%3C%2Ftext%3E%3Ccircle%20cx%3D%2249%22%20cy%3D%2244%22%20r%3D%225%22%20fill%3D%22%23D0391F%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Schibsted+Grotesk:wght@400..700&display=swap">
+<style>:root{
+--paper:#F2F0EA; --paper-2:#E8E5DC; --ink:#1C1B18; --ink-2:#3B3833; --mute:#5F5B53; --rule:#D3CEC3; --rule-2:#BDB7AA;
+--tally:#C8341D; --band:#1C1B18; --band-ink:#F2F0EA; --band-mute:#B3ADA1; --band-rule:#46433D;
+--serif:"Newsreader",ui-serif,Georgia,serif; --sans:"Schibsted Grotesk",ui-sans-serif,system-ui,sans-serif;
+--ease:cubic-bezier(.23,1,.32,1);
+--gut:22px; --measure:40rem;
+color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+:root{
+--paper:#141311; --paper-2:#1D1B18; --ink:#ECE7DC; --ink-2:#D0CABD; --mute:#A39D90; --rule:#302D29; --rule-2:#45413B;
+--tally:#E8573F; --band:#1D1B18; --band-ink:#ECE7DC; --band-mute:#A39D90; --band-rule:#3A3732;
+}
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.58 var(--serif);font-optical-sizing:auto;
+font-kerning:normal;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+p{margin:0}
+img{display:block;max-width:100%}
+.num{font-variant-numeric:tabular-nums lining-nums}
+.ico{width:1em;height:1em;flex:none}
+:focus-visible{outline:2px solid var(--tally);outline-offset:3px;border-radius:2px}
+.skiplink{position:absolute;left:12px;top:-60px;background:var(--ink);color:var(--paper);padding:12px 16px;font:600 14px var(--sans);z-index:9;text-decoration:none}
+.skiplink:focus{top:12px}
+.page{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;max-width:calc(var(--measure) + 2*var(--gut));margin:0 auto;padding:0 var(--gut) 0;
+padding-left:max(var(--gut),env(safe-area-inset-left));padding-right:max(var(--gut),env(safe-area-inset-right))}
+.page > main{flex:1}
+.mast{padding-top:max(18px,env(safe-area-inset-top))}
+.dateline{display:flex;justify-content:space-between;gap:12px;font:500 12.5px/1.2 var(--sans);color:var(--mute);
+padding-bottom:11px;border-bottom:1px solid var(--ink)}
+.wordmark{font:400 clamp(66px,19vw,116px)/.86 var(--serif);font-variation-settings:"opsz" 72;letter-spacing:-.04em;margin:22px 0 0 -.04em}
+.wordmark a{text-decoration:none}
+.tally-dot{color:var(--tally)}
+.tagline{font:italic 400 17px/1.3 var(--serif);color:var(--mute);margin-top:8px}
+.lede{margin-top:26px;border-top:3px double var(--ink);padding-top:26px}
+h1{font:360 clamp(31px,8.2vw,46px)/1.1 var(--serif);font-variation-settings:"opsz" 60;letter-spacing:-.022em;margin:0;text-wrap:pretty}
+.intro{margin-top:20px;color:var(--ink-2);font-size:18px;text-wrap:pretty}
+.budget{margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 0;font:550 13px/1.4 var(--sans);color:var(--ink)}
+.dot{display:inline-block;width:3px;height:3px;border-radius:50%;background:currentColor;opacity:.45;margin:0 9px;vertical-align:middle}
+.past{margin-top:14px;font:500 13.5px/1.4 var(--sans);color:var(--mute)}
+.toc{margin-top:28px}
+.toc-h{font:650 13px/1 var(--sans);color:var(--ink);padding-bottom:8px;border-bottom:1px solid var(--ink)}
+.toc ul{list-style:none;margin:0;padding:0}
+.toc li{border-bottom:1px solid var(--rule)}
+.toc a{display:flex;justify-content:space-between;align-items:baseline;gap:12px;min-height:44px;padding:11px 0 10px;text-decoration:none}
+.toc-t{font:400 18px/1.25 var(--serif)}
+.toc-n{font:500 12.5px/1.2 var(--sans);color:var(--mute);white-space:nowrap}
+@media (hover:hover){.toc a:hover .toc-t{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:var(--rule-2)}}
+.label{display:flex;align-items:center;gap:10px;font:650 13px/1 var(--sans);letter-spacing:.005em;margin:0 0 6px;color:var(--ink)}
+.label::after{content:"";flex:1;border-top:1px solid var(--rule)}
+.tally{width:8px;height:8px;border-radius:50%;background:var(--tally);flex:none}
+.brief{margin-top:56px}
+.brief ol{list-style:none;margin:0;padding:0;counter-reset:b}
+.brief li{padding:14px 0 4px;border-bottom:1px solid var(--rule);font-size:17.5px;line-height:1.5;display:grid;grid-template-columns:26px 1fr;counter-increment:b}
+.brief li::before{content:counter(b);font:600 12.5px/1 var(--sans);color:var(--mute);padding-top:6px;font-variant-numeric:tabular-nums}
+.brief .src{display:flex;width:max-content;align-items:center;gap:3px;min-height:40px;font:550 12.5px/1 var(--sans);color:var(--mute);text-decoration:none}
+.brief span.src{min-height:32px}
+.item{padding:30px 0 22px;border-top:1px solid var(--rule)}
+.sec-head + .item{border-top:0;padding-top:20px}
+.open{display:block;text-decoration:none;color:inherit;-webkit-tap-highlight-color:transparent}
+.open > span{display:block}
+.meta{display:flex !important;flex-wrap:wrap;align-items:center;font:500 12.5px/1.5 var(--sans);color:var(--mute)}
+.plat{color:var(--ink);font-weight:650}
+.meta > span + span:not(.stretch)::before{content:"";display:inline-block;width:3px;height:3px;border-radius:50%;background:currentColor;opacity:.5;margin:0 8px;vertical-align:middle}
+.meta .stretch{margin-left:10px}
+.stretch{font:italic 450 13.5px/1 var(--serif);color:var(--ink);border:1px solid var(--rule-2);border-radius:999px;padding:3px 9px 4px}
+.opened-mark{display:none}
+.title{font:440 23px/1.2 var(--serif);font-variation-settings:"opsz" 36;letter-spacing:-.012em;margin:9px 0 0;text-wrap:pretty}
+.creator{font:500 13.5px/1.4 var(--sans);color:var(--ink-2);margin-top:7px}
+.logline{margin-top:10px;font-size:18px;line-height:1.52;color:var(--ink);text-wrap:pretty}
+.cta{display:inline-flex !important;align-items:center;gap:4px;min-height:44px;margin-top:4px;font:600 13.5px/1 var(--sans);color:var(--ink);
+text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:var(--rule-2)}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;margin-top:4px}
+.lnk{display:inline-flex;align-items:center;gap:6px;min-height:44px;font:600 13.5px/1 var(--sans);color:var(--ink-2);text-decoration:none}
+.lnk .ico{width:15px;height:15px}
+.lnk.cta{margin-top:0}
+.item:has(.open:hover) .lnk.cta,.lnk.cta:hover{text-decoration-color:currentColor}
+.open:hover .title{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:var(--rule-2)}
+.thumb{float:right;width:112px;margin:12px 0 8px 16px;aspect-ratio:16/9;overflow:hidden;border-radius:2px;background:var(--paper-2)}
+.thumb img{width:100%;height:100%;object-fit:cover;filter:saturate(.88)}
+.is-opened .title{color:var(--mute)}
+.is-opened .opened-mark{display:inline-flex;align-items:center;gap:4px;color:var(--mute)}
+.is-opened .opened-mark::before{content:"";width:6px;height:6px;border-radius:50%;border:1px solid currentColor}
+.why{margin-top:6px;font:italic 400 16.5px/1.5 var(--serif);color:var(--ink-2);clear:both}
+.why-k{font:normal 650 12.5px/1 var(--sans);color:var(--ink);margin-right:4px}
+.more{margin-top:8px}
+.more summary{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;list-style:none;font:550 13.5px/1 var(--sans);color:var(--ink-2)}
+.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:"";width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .25s var(--ease)}
+.more[open] summary::after{transform:translateY(2px) rotate(-135deg)}
+.more-body,.hero-summary{font-size:17px;line-height:1.58;color:var(--ink-2);padding:2px 0 6px}
+.more[open] .more-body{animation:reveal .35s var(--ease)}
+@keyframes reveal{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.jumps{margin-top:12px}
+.jumps-h{font:650 12.5px/1 var(--sans);color:var(--ink);margin-bottom:2px}
+.jumps ul{list-style:none;margin:0;padding:0}
+.jumps a{display:flex;gap:12px;align-items:baseline;min-height:44px;padding:11px 0;border-bottom:1px solid var(--rule);text-decoration:none;font-size:16.5px;line-height:1.35}
+.jumps li:first-child a{border-top:1px solid var(--rule)}
+.jumps a .num{font:600 13px/1.35 var(--sans);color:var(--ink);min-width:3.4em}
+.also{margin-top:8px;font:500 12.5px/1.5 var(--sans);color:var(--mute)}
+.also a{color:var(--ink-2);text-underline-offset:3px;text-decoration-color:var(--rule-2)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.actions:empty{display:none}
+.fb{display:flex;flex-wrap:wrap;align-items:center;gap:2px 4px;width:100%;margin-top:2px}
+.fb[hidden]{display:none}
+.fb-k{font:500 12.5px/1 var(--sans);color:var(--mute);margin-right:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:0 14px;border:1px solid var(--rule-2);border-radius:2px;
+background:transparent;color:var(--ink);font:550 13.5px/1 var(--sans);text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent;
+transition:background-color .16s var(--ease),color .16s var(--ease),border-color .16s var(--ease),transform .12s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn.ghost{border-color:transparent;color:var(--mute);padding:0 10px;font-weight:500}
+.btn.ghost[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+@media (hover:hover){.btn:hover{border-color:var(--ink)}.btn.ghost:hover{color:var(--ink);border-color:var(--rule)}}
+.pick{margin-top:64px}
+.pick .label{margin-bottom:18px}
+.hero{border-top:0;padding:0}
+.thumb-hero{float:none;width:auto;margin:0 0 18px;aspect-ratio:16/9;border-radius:2px}
+.thumb-hero img{filter:none}
+.hero .title{font-size:clamp(29px,7.6vw,40px);line-height:1.1;font-weight:400;font-variation-settings:"opsz" 60;letter-spacing:-.02em;margin-top:12px}
+.hero .creator{font-size:14px;margin-top:10px}
+.hero .logline{font-size:20px;line-height:1.48;margin-top:14px}
+.hero .cta{display:flex !important;justify-content:space-between;width:100%;min-height:54px;margin-top:22px;padding:0 18px;background:var(--ink);color:var(--paper);
+text-decoration:none;border-radius:2px;font-size:14.5px;transition:transform .12s var(--ease)}
+.hero .open:active .cta{transform:scale(.99)}
+.hero .open:hover .title{text-decoration:none}
+.hero .why{margin-top:16px}
+.hero .links{margin-top:6px}
+.hero-summary{margin-top:10px}
+.sec{margin-top:72px}
+.sec-head{border-top:2px solid var(--ink);padding-top:14px}
+.sec-head h2{font:400 31px/1.08 var(--serif);font-variation-settings:"opsz" 48;letter-spacing:-.02em;margin:0}
+.kicker{font:italic 400 17px/1.4 var(--serif);color:var(--mute);margin-top:6px}
+.skip{margin-top:72px}
+.skip ul{list-style:none;margin:0;padding:0}
+.skip li{padding:14px 0;border-bottom:1px dashed var(--rule-2)}
+.skip li:last-child{border-bottom:0}
+.skip-t{font-size:16.5px;line-height:1.45;color:var(--ink-2);text-decoration:line-through;text-decoration-thickness:1px;text-decoration-color:var(--rule-2)}
+.skip-t a{text-decoration:inherit;text-decoration-color:inherit}
+.skip-w{font-size:15.5px;line-height:1.5;color:var(--mute);margin-top:3px}
+.lib{margin:72px calc(-1*var(--gut)) 0;padding:28px var(--gut) 34px;background:var(--paper-2)}
+.lib figure{margin:14px 0 0}
+.lib blockquote{margin:0;position:relative}
+.lib blockquote p{font:italic 340 clamp(25px,6.6vw,33px)/1.28 var(--serif);font-variation-settings:"opsz" 48;letter-spacing:-.012em;text-indent:-.42em;text-wrap:pretty}
+.lib blockquote p::before{content:"\201C"}
+.lib blockquote p::after{content:"\201D"}
+.lib figcaption{margin-top:16px;font:500 13.5px/1.4 var(--sans);color:var(--ink-2)}
+.lib cite{font-style:normal;font-weight:650;color:var(--ink)}
+.lib-note{margin-top:10px;font-size:16px;line-height:1.5;color:var(--ink-2)}
+.lib-note a{text-underline-offset:4px;text-decoration-color:var(--rule-2)}
+.end{width:100vw;margin:88px 0 0 calc(50% - 50vw);background:var(--band);color:var(--band-ink);
+padding:64px max(var(--gut),calc((100vw - var(--measure))/2)) max(40px,env(safe-area-inset-bottom))}
+.end-big{font:350 clamp(44px,12.5vw,76px)/.98 var(--serif);font-variation-settings:"opsz" 72;letter-spacing:-.035em;text-wrap:balance}
+.end-sub{font:italic 400 clamp(22px,5.6vw,28px)/1.3 var(--serif);color:var(--band-mute);margin-top:12px}
+.funnel{margin-top:30px;padding-top:18px;border-top:1px solid var(--band-rule);font-size:17px;line-height:1.55;color:var(--band-ink);max-width:34rem}
+.end-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn.inv{color:var(--band-ink);border-color:var(--band-rule)}
+.btn.inv.ghost{border-color:var(--band-rule);color:var(--band-ink);padding:0 14px;margin-left:0}
+@media (hover:hover){.btn.inv:hover{border-color:var(--band-ink)}}
+.export-status{min-height:1.5em;margin-top:10px;font:500 13px/1.5 var(--sans);color:var(--band-mute)}
+.export-box{display:block;width:100%;height:120px;margin-top:8px;background:transparent;color:var(--band-ink);border:1px solid var(--band-rule);border-radius:2px;font:12px/1.4 ui-monospace,monospace;padding:10px}
+.export-box[hidden]{display:none}
+.pager{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;margin-top:36px;border-top:1px solid var(--band-rule);font:550 13px/1 var(--sans)}
+.pager a:last-child{justify-self:end}
+.pager a{display:inline-flex;align-items:center;gap:4px;min-height:48px;color:var(--band-ink);text-decoration:none}
+.colophon{margin-top:14px;font:400 12.5px/1.5 var(--sans);color:var(--band-mute)}
+@media (prefers-color-scheme:dark){.end{border-top:1px solid var(--rule)}}
+.archive-h{margin-top:28px;border-top:3px double var(--ink);padding-top:24px;font-size:clamp(34px,9vw,50px)}
+.archive{list-style:none;margin:22px 0 0;padding:0}
+.archive li{border-top:1px solid var(--rule)}
+.archive a{display:block;padding:18px 0 20px;text-decoration:none}
+.a-meta{display:flex;flex-wrap:wrap;gap:4px 14px;font:500 12.5px/1.4 var(--sans);color:var(--mute)}
+.a-new{color:var(--ink);font-weight:650}
+.a-head{display:block;margin-top:6px;font:400 21px/1.25 var(--serif);letter-spacing:-.01em;text-wrap:pretty}
+@media (hover:hover){.archive a:hover .a-head{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px;text-decoration-color:var(--rule-2)}}
+.end-small{padding-top:40px}
+@media (min-width:720px){
+:root{--gut:40px}
+body{font-size:19px}
+.page > main{flex:1}
+.mast{padding-top:44px}
+.wordmark{margin-top:30px}
+.lede{margin-top:34px;padding-top:34px}
+.intro{font-size:19.5px}
+.brief{margin-top:72px}
+.pick,.sec,.skip,.lib{margin-top:96px}
+.thumb:not(.thumb-hero){width:168px;margin-left:24px}
+.title{font-size:25px}
+.logline{font-size:19px}
+.hero .logline{font-size:21px}
+.hero .cta{width:auto;display:inline-flex !important;gap:28px}
+.lib{margin-left:0;margin-right:0;padding:40px 44px 44px}
+.end{margin-top:120px;padding-top:96px}
+}
+@media (prefers-color-scheme:dark){.thumb img{filter:saturate(.8) brightness(.9)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}}
+@media print{.actions,.end-actions,.toc,.skiplink{display:none}.end{background:none;color:inherit}}</style>
+</head>
+<body data-date="2026-12-22" data-edition="2">
+<a class="skiplink" href="#main">Skip to today's edition</a>
+<div class="page">
+  <header class="mast">
+    <p class="dateline"><span>Tuesday, December 22, 2026</span><span>No. <span class="num">2</span></span><span>~<span class="num">7</span> min</span></p>
+    <p class="wordmark"><a href="../" aria-label="Enough, latest edition">Enough<span class="tally-dot">.</span></a></p>
+    <p class="tagline">A daily edition for McClain</p>
+  </header>
+  <main id="main">
+    <div class="lede">
+      <h1>Claude Opus 5.6 is out at the same price. The people who tested it all week agree: a great builder that still needs your taste.</h1>
+      <p class="intro">9 picks today. About 7 minutes to skim the page, and you can stop whenever you like.</p>
+      <p class="budget"><span><span class="num">21</span> min to read</span><span class="dot" aria-hidden="true"></span><span><span class="num">172</span> min to watch or listen</span></p>
+      
+      <nav class="toc" aria-label="In this edition"><p class="toc-h">Inside</p><ul><li><a href="#s-build"><span class="toc-t">Build with AI</span><span class="toc-n">2 picks, <span class="num">12</span> min</span></a></li><li><a href="#s-business"><span class="toc-t">Business and sales</span><span class="toc-n">2 picks, <span class="num">4</span> min</span></a></li><li><a href="#s-craft"><span class="toc-t">Craft and taste</span><span class="toc-n">1 pick, <span class="num">9</span> min</span></a></li><li><a href="#s-inner-game"><span class="toc-t">Inner game</span><span class="toc-n">1 pick, <span class="num">85</span> min</span></a></li><li><a href="#s-faith"><span class="toc-t">Faith</span><span class="toc-n">1 pick, <span class="num">36</span> min</span></a></li><li><a href="#s-stretch"><span class="toc-t">Stretch</span><span class="toc-n">1 pick, <span class="num">5</span> min</span></a></li></ul></nav>
+    </div>
+    
+  <section class="brief" id="brief" aria-labelledby="brief-h">
+    <h2 class="label" id="brief-h">The 2-minute AI brief</h2>
+    <ol>
+      <li><p>Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same prices as before ($4/$20 and $2/$10 per million tokens). Both are much better at visual work, 3D and front-end, and Sonnet 5.6 is now the default on the free plan. <a class="src" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener" target="_blank">Anthropic<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></li><li><p>Usage limits are up to 2x on eligible paid Claude plans from Dec 21 to Jan 3. A good window for the long agent jobs you have been putting off. <a class="src" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener" target="_blank">Anthropic<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></li><li><p>Claude Code v2.1.354 makes 5.6 the default and starts effort at medium. Saved effort and auto-compact settings do not carry over, so set them again with /effort and /autocompact on your agents. <a class="src" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.354" rel="noopener" target="_blank">Claude Code releases<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></li><li><p>OpenAI opened Voyager, a partner program that gives select companies early access to GPT-Ada, a new frontier model. Partners include AMD, Shopify, Epic Games and Higgsfield. Not something you can use yet. <a class="src" href="https://openai.com/index/voyager" rel="noopener" target="_blank">OpenAI<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></li><li><p>Notion added an AI Command Center under Settings, Notion AI: see your workspace&#39;s AI spend, pick which models are available and set credit limits. <a class="src" href="https://x.com/NotionHQ/status/2135143326546624666" rel="noopener" target="_blank">Notion on X<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></li><li><p>Luma Build is in beta: describe a creative tool you want and Luma&#39;s agents build it, no coding. <a class="src" href="https://www.instagram.com/reel/DhN4tMzNr62/" rel="noopener" target="_blank">Luma<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></li>
+    </ol>
+  </section>
+    
+  <section class="pick" id="pick" aria-labelledby="pick-h">
+    <p class="label" id="pick-h"><span class="tally" aria-hidden="true"></span>Today's pick</p>
+    
+  <article class="item hero" id="i-pod-howiai-opus-56-review" data-item="pod-howiai-opus-56-review" data-platform="podcast" data-tags="claude,agents,models">
+    <a class="open" href="https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas" data-open rel="noopener" target="_blank">
+      
+      <span class="meta"><span class="plat">Podcast</span><span>Listen <span class="num">42</span> min</span><span class="opened-mark" aria-hidden="true">Opened</span></span>
+      <h2 class="title">My honest Opus 5.6 and Sonnet 5.6 review</h2>
+      <span class="creator">Claire Vo, How I AI (Lenny&#39;s Newsletter)</span>
+      <span class="logline">Claire Vo ran Opus 5.6 and Sonnet 5.6 on real business work for a week and found great code with weak product taste.</span>
+      <span class="cta">Listen on How I AI (Lenny&#39;s Newsletter)<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    
+    <p class="why"><span class="why-k">For you</span> Your Claude Code agents move to 5.6 on their next update. This tells you which jobs to keep on Opus, which to hand to Sonnet, and where your taste still has to step in.</p>
+    <div class="hero-summary"><p>Opus 5.6 one-shot her own Devin-style coding agent for $0.14 a run and worked alone for 12 hours, but also rewrote 27 courses before checking in. Sonnet 5.6 took over most of her everyday Opus work at half the price. The prompting fixes start at 35:00 in the video, including the overnight prompt she caps at $15.</p></div>
+    <p class="also">Also on <a href="https://youtu.be/7ID1BI4H1wM" rel="noopener" target="_blank">YouTube</a>, <a href="https://podcasters.spotify.com/pod/show/pen-name/episodes/My-honest-Opus-5-6-and-Sonnet-5-6-review-e3uoumc" rel="noopener" target="_blank">Spotify</a></p>
+    <div class="actions">
+      <span class="fb" hidden>
+        <span class="fb-k">Tune tomorrow</span>
+        <button type="button" class="btn ghost" value="more" aria-pressed="false"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.5v9M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>More like this</button>
+        <button type="button" class="btn ghost" value="less" aria-pressed="false"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Not for me</button>
+      </span>
+    </div>
+  </article>
+  </section>
+    
+  <section class="sec" id="s-build" aria-labelledby="h-build">
+    <header class="sec-head">
+      <h2 id="h-build">Build with AI</h2>
+      <p class="kicker">What the new Claude is actually good for</p>
+    </header>
+    
+  <article class="item" id="i-x-2135109365401309225" data-item="x-2135109365401309225" data-platform="x" data-tags="prompting,claude,video">
+    <a class="open" href="https://x.com/alexalbert__/status/2135109365401309225" data-open rel="noopener" target="_blank">
+      
+      <span class="meta"><span class="plat">X</span><span>Read <span class="num">1</span> min</span><span class="opened-mark" aria-hidden="true">Opened</span></span>
+      <h3 class="title">The snippet I add to Opus 5.6 prompts for higher quality one-shots</h3>
+      <span class="creator">Alex Albert</span>
+      <span class="logline">An Anthropic researcher shares the paragraph he adds to Opus 5.6 prompts to get work a professional would respect.</span></a>
+    <p class="links"><a class="lnk cta" href="https://x.com/alexalbert__/status/2135109365401309225" rel="noopener" target="_blank" data-open tabindex="-1" aria-hidden="true">Read on X<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+    <p class="why"><span class="why-k">For you</span> Written for 3D and video, so it drops almost straight into your ai-video-editing skill as the review pass.</p>
+    <details class="more"><summary><span>Summary</span></summary><div class="more-body"><p>It tells the model to study real references, get a rough version working end to end, then spend most of its time looking at what it made: render, zoom in, check frames for flicker, fix the worst thing, look again. When it thinks it is done, a fresh subagent critiques it like a picky expert before a second full pass, and it ends by saying what is still weak.</p></div></details>
+    
+    <div class="actions">
+      <span class="fb" hidden>
+        <span class="fb-k">Tune tomorrow</span>
+        <button type="button" class="btn ghost" value="more" aria-pressed="false"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.5v9M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>More like this</button>
+        <button type="button" class="btn ghost" value="less" aria-pressed="false"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Not for me</button>
+      </span>
+    </div>
+  </article>
+  <article class="item" id="i-rd-machines-i-built-in-my-sleep" data-item="rd-machines-i-built-in-my-sleep" data-platform="substack" data-tags="ai film,agents,taste">
+    <a class="open" href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep" data-open rel="noopener" target="_blank">
+      
+      <span class="meta"><span class="plat">Substack</span><span>Read <span class="num">11</span> min</span><span class="opened-mark" aria-hidden="true">Opened</span></span>
+      <h3 class="title">Machines I Built in My Sleep</h3>
+      <span class="creator">Ethan Mollick, One Useful Thing</span>
+      <span class="logline">Ethan Mollick shows what Opus 5.6 built while he slept, from a 49-minute film made only in code to a research paper.</span></a>
+    <p class="links"><a class="lnk cta" href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep" rel="noopener" target="_blank" data-open tabindex="-1" aria-hidden="true">Read on One Useful Thing<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="lnk" href="https://read.readwise.io/read/01maepw0mk7w27qx1qbm7tfsq2" rel="noopener" target="_blank" data-open><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 9.5V8a5 5 0 0 1 10 0v1.5M3 9.5h1.6v3.3H3.6A.6.6 0 0 1 3 12.2zM13 9.5h-1.6v3.3h1a.6.6 0 0 0 .6-.6z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>Listen in Reader</a></p>
+    <p class="why"><span class="why-k">For you</span> The film section is the honest picture of AI filmmaking: impressive, and still a director&#39;s job. His closing challenge is worth doing over the break: one ambitious job you know well enough to judge.</p>
+    <details class="more"><summary><span>Summary</span></summary><div class="more-body"><p>The film, a version of The Call of Cthulhu, took 87,000 lines of code, and the AI chose never to show a face because it could not draw one well. He also had Claude attempt 5,327 computer tasks across 806 jobs: 52% of ordinary work came back ready to use, but only 11% of the hardest versions. His point is that expertise and taste now decide whether a project gets finished.</p></div></details>
+    
+    <div class="actions">
+      <span class="fb" hidden>
+        <span class="fb-k">Tune tomorrow</span>
+        <button type="button" class="btn ghost" value="more" aria-pressed="false"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.5v9M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>More like this</button>
+        <button type="button" class="btn ghost" value="less" aria-pressed="false"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Not for me</button>
+      </span>
+    </div>
+  </article>
+  </section>
+  <section class="sec" id="s-business" aria-labelledby="h-business">
+    <header class="sec-head">
+      <h2 id="h-business">Business and sales</h2>
+      <p class="kicker">Your buyers, and how to talk to them</p>
+    </header>
+    
+  <article class="item" id="i-x-2135092419465244883" data-item="x-2135092419465244883" data-platform="x" data-tags="marketing,cmo,chalant">
+    <a class="open" href="https://x.com/businessbarista/status/2135092419465244883" data-open rel="noopener" target="_blank">
+      
+      <span class="meta"><span class="plat">X</span><span>Read <span class="num">3</span> min</span><span class="opened-mark" aria-hidden="true">Opened</span></span>
+      <h3 class="title">Notes from a dinner with 30 enterprise CMOs on AI</h3>
+      <span class="creator">Alex Lieberman</span>
+      <span class="logline">Morning Brew&#39;s cofounder shares his notes from a dinner with 30 enterprise CMOs on how AI is changing their jobs.</span></a>
+    <p class="links"><a class="lnk cta" href="https://x.com/businessbarista/status/2135092419465244883" rel="noopener" target="_blank" data-open tabindex="-1" aria-hidden="true">Read on X<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+    <p class="why"><span class="why-k">For you</span> These are the people who buy Chalant&#39;s films. Notes 1 and 11 make the case for made-by-people work in their own words.</p>
+    <details class="more"><summary><span>Summary</span></summary><div class="more-body"><p>The themes: a &quot;relevance barbell&quot; of full AI adoption plus very human, in-person work; nostalgia and anti-slop work as a quick way to earn trust; creative engines running thousands of ad variations, and the brand-safety fights that follow. He also flags marketing to buyer-side agents and measuring results when nobody clicks through from search.</p></div></details>
+    
+    <div class="actions">
+      <span class="fb" hidden>
+        <span class="fb-k">Tune tomorrow</span>
+        <button type="button" class="btn ghost" value="more" aria-pressed="false"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.5v9M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>More like this</button>
+        <button type="button" class="btn ghost" value="less" aria-pressed="false"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Not for me</button>
+      </span>
+    </div>
+  </article>
+  <article class="item" id="i-ig-DhLbVqTgkGs" data-item="ig-DhLbVqTgkGs" data-platform="instagram" data-tags="sales,agency">
+    <a class="open" href="https://www.instagram.com/reel/DhLbVqTgkGs/" data-open rel="noopener" target="_blank">
+      
+      <span class="meta"><span class="plat">Instagram</span><span>Read <span class="num">1</span> min</span><span class="opened-mark" aria-hidden="true">Opened</span></span>
+      <h3 class="title">Say what you actually think on sales calls</h3>
+      <span class="creator">Chris Do</span>
+      <span class="logline">Chris Do on the sales-call change that worked for him: stop presenting and hoping, start asking the direct questions.</span></a>
+    <p class="links"><a class="lnk cta" href="https://www.instagram.com/reel/DhLbVqTgkGs/" rel="noopener" target="_blank" data-open tabindex="-1" aria-hidden="true">Read on Instagram<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+    <p class="why"><span class="why-k">For you</span> Four questions to bring to your next Chalant scoping call, before you build the budget.</p>
+    <details class="more"><summary><span>Summary</span></summary><div class="more-body"><p>His coach told him to show up as a peer, not a vendor asking for approval. The four questions he now asks: What happens if you do nothing? Who else has to say yes? What have you set aside to solve this? Why now? His line: hope is not a sales strategy, it is neediness with good manners.</p></div></details>
+    
+    <div class="actions">
+      <span class="fb" hidden>
+        <span class="fb-k">Tune tomorrow</span>
+        <button type="button" class="btn ghost" value="more" aria-pressed="false"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.5v9M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>More like this</button>
+        <button type="button" class="btn ghost" value="less" aria-pressed="false"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Not for me</button>
+      </span>
+    </div>
+  </article>
+  </section>
+  <section class="sec" id="s-craft" aria-labelledby="h-craft">
+    <header class="sec-head">
+      <h2 id="h-craft">Craft and taste</h2>
+      <p class="kicker">Making things that feel made</p>
+    </header>
+    
+  <article class="item" id="i-yt-yrK4eZoKUGw" data-item="yt-yrK4eZoKUGw" data-platform="youtube" data-tags="cinematography,film language">
+    <a class="open" href="https://www.youtube.com/watch?v=yrK4eZoKUGw" data-open rel="noopener" target="_blank">
+      
+      <span class="meta"><span class="plat">YouTube</span><span>Watch <span class="num">9</span> min</span><span class="opened-mark" aria-hidden="true">Opened</span></span><span class="thumb"><img src="https://i2.ytimg.com/vi/yrK4eZoKUGw/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"></span>
+      <h3 class="title">How Lynch Made 10,191 Look Suspiciously Like 1890</h3>
+      <span class="creator">wolfcrow</span>
+      <span class="logline">How Lynch&#39;s Dune crew made the year 10,191 look Victorian, from a lamp in front of the lens to the sandworm&#39;s sound.</span></a>
+    <p class="links"><a class="lnk cta" href="https://www.youtube.com/watch?v=yrK4eZoKUGw" rel="noopener" target="_blank" data-open tabindex="-1" aria-hidden="true">Watch on YouTube<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+    <p class="why"><span class="why-k">For you</span> A short lesson in building a look from constraints, the same problem as making a brand film feel like nobody else&#39;s.</p>
+    <details class="more"><summary><span>Summary and jump points</span></summary><div class="more-body"><p>Cinematographer Freddie Francis used a Lightflex, a lamp shining onto glass in front of the lens, to lift shadows shot by shot and tint them warm to match the desert sky. Each of the four planets got its own textures and costumes so you know where you are at a glance, and the sandworm sound was sand dragged over plexiglass and slowed down.</p><div class="jumps"><p class="jumps-h">Jump to</p><ul><li><a href="https://www.youtube.com/watch?v=yrK4eZoKUGw&amp;t=67s" data-open rel="noopener" target="_blank"><span class="num">1:07</span> <span>the Lightflex trick for shadows</span></a></li><li><a href="https://www.youtube.com/watch?v=yrK4eZoKUGw&amp;t=129s" data-open rel="noopener" target="_blank"><span class="num">2:09</span> <span>four planets you can tell apart at a glance</span></a></li><li><a href="https://www.youtube.com/watch?v=yrK4eZoKUGw&amp;t=440s" data-open rel="noopener" target="_blank"><span class="num">7:20</span> <span>building the sound of the worm</span></a></li></ul></div></div></details>
+    
+    <div class="actions">
+      <span class="fb" hidden>
+        <span class="fb-k">Tune tomorrow</span>
+        <button type="button" class="btn ghost" value="more" aria-pressed="false"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.5v9M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>More like this</button>
+        <button type="button" class="btn ghost" value="less" aria-pressed="false"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Not for me</button>
+      </span>
+    </div>
+  </article>
+  </section>
+  <section class="sec" id="s-inner-game" aria-labelledby="h-inner-game">
+    <header class="sec-head">
+      <h2 id="h-inner-game">Inner game</h2>
+      <p class="kicker">Ambition and what it costs</p>
+    </header>
+    
+  <article class="item" id="i-pod-cal-newport-buffett-deep-work" data-item="pod-cal-newport-buffett-deep-work" data-platform="podcast" data-tags="deep work,ambition,balance">
+    <a class="open" href="https://pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/traffic.megaphone.fm/BVLLC7205509853.mp3" data-open rel="noopener" target="_blank">
+      
+      <span class="meta"><span class="plat">Podcast</span><span>Listen <span class="num">85</span> min</span><span class="opened-mark" aria-hidden="true">Opened</span></span>
+      <h3 class="title">On Warren Buffet and Deep Work</h3>
+      <span class="creator">Cal Newport, The Cal Newport Show</span>
+      <span class="logline">Cal Newport and Brad Stulberg on what Buffett&#39;s single-minded focus cost him, and how to find depth without paying that price.</span></a>
+    <p class="links"><a class="lnk cta" href="https://pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/traffic.megaphone.fm/BVLLC7205509853.mp3" rel="noopener" target="_blank" data-open tabindex="-1" aria-hidden="true">Listen on The Cal Newport Show<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+    <p class="why"><span class="why-k">For you</span> You highlighted Slow Productivity and Living Life Backward this year. This asks the same question about one of the most admired focused lives there is.</p>
+    <details class="more"><summary><span>Summary</span></summary><div class="more-body"><p>After Buffett&#39;s death at 96, press coverage showed how much his intense focus cost other parts of his life. Cal and Brad Stulberg talk through their own struggles with the right mix of ambition and balance. The Buffett part is the first 15 minutes; the rest is listener questions.</p></div></details>
+    
+    <div class="actions">
+      <span class="fb" hidden>
+        <span class="fb-k">Tune tomorrow</span>
+        <button type="button" class="btn ghost" value="more" aria-pressed="false"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.5v9M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>More like this</button>
+        <button type="button" class="btn ghost" value="less" aria-pressed="false"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Not for me</button>
+      </span>
+    </div>
+  </article>
+  </section>
+  <section class="sec" id="s-faith" aria-labelledby="h-faith">
+    <header class="sec-head">
+      <h2 id="h-faith">Faith</h2>
+      <p class="kicker">Christmas week</p>
+    </header>
+    
+  <article class="item" id="i-pod-keller-fathers-of-jesus" data-item="pod-keller-fathers-of-jesus" data-platform="podcast" data-tags="faith,advent">
+    <a class="open" href="http://podcast.gospelinlife.com/e/the-fathers-of-jesus/" data-open rel="noopener" target="_blank">
+      
+      <span class="meta"><span class="plat">Podcast</span><span>Listen <span class="num">36</span> min</span><span class="opened-mark" aria-hidden="true">Opened</span></span>
+      <h3 class="title">The Fathers of Jesus</h3>
+      <span class="creator">Timothy Keller, Gospel in Life</span>
+      <span class="logline">A Tim Keller Advent sermon on Joseph, a man faithful to the law without being harsh, and what his dream revealed.</span></a>
+    <p class="links"><a class="lnk cta" href="http://podcast.gospelinlife.com/e/the-fathers-of-jesus/" rel="noopener" target="_blank" data-open tabindex="-1" aria-hidden="true">Listen on Gospel in Life<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+    <p class="why"><span class="why-k">For you</span> Christmas week, and Joseph is the figure the season usually skips. Thoughtful and about the length of a drive.</p>
+    <details class="more"><summary><span>Summary</span></summary><div class="more-body"><p>Keller starts with Joseph&#39;s character: he keeps God&#39;s law but refuses to shame Mary, and plans to end the engagement quietly. Then the angel&#39;s message points to who Jesus is, what he came to teach, and his authority. Preached at Redeemer in 2014 on Matthew 1:18-25.</p></div></details>
+    
+    <div class="actions">
+      <span class="fb" hidden>
+        <span class="fb-k">Tune tomorrow</span>
+        <button type="button" class="btn ghost" value="more" aria-pressed="false"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.5v9M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>More like this</button>
+        <button type="button" class="btn ghost" value="less" aria-pressed="false"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Not for me</button>
+      </span>
+    </div>
+  </article>
+  </section>
+  <section class="sec" id="s-stretch" aria-labelledby="h-stretch">
+    <header class="sec-head">
+      <h2 id="h-stretch">Stretch</h2>
+      <p class="kicker">Outside your usual feed, on purpose</p>
+    </header>
+    
+  <article class="item is-stretch" id="i-rd-in-praise-of-inefficiency" data-item="rd-in-praise-of-inefficiency" data-platform="article" data-tags="creativity,doing less">
+    <a class="open" href="https://kk.org/thetechnium/in-praise-of-inefficiency/" data-open rel="noopener" target="_blank">
+      
+      <span class="meta"><span class="plat">Article</span><span>Read <span class="num">5</span> min</span><span class="stretch">Stretch</span><span class="opened-mark" aria-hidden="true">Opened</span></span>
+      <h3 class="title">In Praise of Inefficiency</h3>
+      <span class="creator">Kevin Kelly, The Technium</span>
+      <span class="logline">Kevin Kelly argues creativity needs waste: about a third of your time should go to experiments that will probably fail.</span></a>
+    <p class="links"><a class="lnk cta" href="https://kk.org/thetechnium/in-praise-of-inefficiency/" rel="noopener" target="_blank" data-open tabindex="-1" aria-hidden="true">Read on The Technium<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="lnk" href="https://read.readwise.io/read/01maepw25jn8dn676f7tqgzgmm" rel="noopener" target="_blank" data-open><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 9.5V8a5 5 0 0 1 10 0v1.5M3 9.5h1.6v3.3H3.6A.6.6 0 0 1 3 12.2zM13 9.5h-1.6v3.3h1a.6.6 0 0 0 .6-.6z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>Listen in Reader</a></p>
+    <p class="why"><span class="why-k">For you</span> A counterweight to a day of one-shot AI demos, from someone who has watched tech for decades. It fits the doing-less thread in your reading.</p>
+    <details class="more"><summary><span>Summary</span></summary><div class="more-body"><p>New things rarely arrive in one shot, so detours, dead ends and junk are the price of finding them. He calls it the creativity tax and pays it by making something cool and useless every day. Optimize two thirds, explore one third, and explore before you optimize.</p></div></details>
+    
+    <div class="actions">
+      <span class="fb" hidden>
+        <span class="fb-k">Tune tomorrow</span>
+        <button type="button" class="btn ghost" value="more" aria-pressed="false"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.5v9M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>More like this</button>
+        <button type="button" class="btn ghost" value="less" aria-pressed="false"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Not for me</button>
+      </span>
+    </div>
+  </article>
+  </section>
+    
+  <section class="skip" aria-labelledby="skip-h">
+    <h2 class="label" id="skip-h">Safe to skip</h2>
+    <ul>
+      <li><p class="skip-t"><a href="https://x.com/higgsfield_ai/status/2135126951614689371" rel="noopener" target="_blank">Higgsfield&#39;s flood of &quot;one prompt, AAA game&quot; demos</a></p><p class="skip-w">More than ten posts in one day across X and Instagram, all selling its MCP and GPUs. Mollick&#39;s piece shows the same abilities with the real costs and flaws.</p></li><li><p class="skip-t"><a href="https://podcasters.spotify.com/pod/show/nlw/episodes/Why-Anthropic-Wont-Let-You-Use-Its-Most-Powerful-Claude-e3uopn9" rel="noopener" target="_blank">The #DeClaude boycott calls</a></p><p class="skip-w">The new safeguards cover bio, cyber, cryptography and a narrow slice of AI research (LLM pretraining). Your coding, video and business agents are not affected, and the 5.5 models stay available.</p></li><li><p class="skip-t"><a href="https://www.youtube.com/watch?v=VXsC700A3RM" rel="noopener" target="_blank">Two-hour &quot;Opus 5.6 is the scariest model ever&quot; live streams</a></p><p class="skip-w">First reactions with no workflow at the end. Claire Vo&#39;s tested week covers the same ground in 42 minutes.</p></li>
+    </ul>
+  </section>
+    
+  <section class="lib" aria-labelledby="lib-h">
+    <h2 class="label" id="lib-h">From your library</h2>
+    <figure>
+      <blockquote><p>Discernment is not knowing the difference between right and wrong. It is knowing the difference between right and almost right.</p></blockquote>
+      <figcaption><cite>The Difference Discernment Makes</cite>, J.D. Tyler (quoting Charles Spurgeon), 2026</figcaption>
+    </figure>
+    
+    <p class="lib-note"><span class="why-k">Goes with</span> <a href="#i-pod-howiai-opus-56-review">My honest Opus 5.6 and Sonnet 5.6 review</a></p>
+  </section>
+  </main>
+  <footer class="end" id="end">
+    <p class="end-big">That's enough for today.</p>
+    <p class="end-sub">Go live your day.</p>
+    <p class="funnel">This morning I went through 148 posts, videos and articles from 142 sources. 9 made it. The rest can wait.</p>
+    <div class="end-actions">
+      <a class="btn inv" href="../archive/">Past editions</a>
+      <button type="button" class="btn inv ghost" id="export" hidden>Export my taps</button>
+    </div>
+    <p class="export-status" id="export-status" role="status" aria-live="polite"></p>
+    <textarea class="export-box" id="export-box" hidden readonly aria-label="Your taps as JSON"></textarea>
+    <nav class="pager" aria-label="Editions"><a href="../2026-12-21/"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 4 6 8l4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Mon, Dec 21</a><a href="../archive/">All editions</a><span></span></nav>
+    <p class="colophon">Enough. No. 2. Made for McClain, ready at 6:25 AM. Unlisted, not indexed.</p>
+  </footer>
+</div>
+<script>(function(){
+  var K='enough:v1', s={};
+  try{ s=JSON.parse(localStorage.getItem(K))||{}; }catch(e){ s={}; }
+  s.opened=s.opened||{}; s.taps=s.taps||{};
+  function save(){ try{ localStorage.setItem(K, JSON.stringify(s)); }catch(e){} }
+  var issue=document.body.getAttribute('data-date');
+  var items=document.querySelectorAll('[data-item]');
+  Array.prototype.forEach.call(items, function(el){
+    var id=el.getAttribute('data-item');
+    var t=el.querySelector('.title'), c=el.querySelector('.creator');
+    var info={ title:t?t.textContent.trim():'', creator:c?c.textContent.trim():'', platform:el.getAttribute('data-platform')||'', tags:(el.getAttribute('data-tags')||'').split(',').filter(Boolean) };
+    if(s.opened[id]) el.classList.add('is-opened');
+    Array.prototype.forEach.call(el.querySelectorAll('a[data-open]'), function(a){
+      a.addEventListener('click', function(){
+        if(!s.opened[id]) s.opened[id]={ at:new Date().toISOString(), issue:issue, title:info.title };
+        save(); el.classList.add('is-opened');
+      });
+    });
+    var fb=el.querySelector('.fb'); if(!fb) return;
+    fb.hidden=false;
+    var btns=fb.querySelectorAll('button');
+    function paint(){ Array.prototype.forEach.call(btns, function(b){ b.setAttribute('aria-pressed', String(!!(s.taps[id] && s.taps[id].v===b.value))); }); }
+    paint();
+    Array.prototype.forEach.call(btns, function(b){
+      b.addEventListener('click', function(){
+        if(s.taps[id] && s.taps[id].v===b.value) delete s.taps[id];
+        else s.taps[id]={ v:b.value, at:new Date().toISOString(), issue:issue, title:info.title, creator:info.creator, platform:info.platform, tags:info.tags };
+        save(); paint();
+      });
+    });
+  });
+  var ex=document.getElementById('export'), st=document.getElementById('export-status'), box=document.getElementById('export-box');
+  if(!ex) return;
+  ex.hidden=false;
+  ex.addEventListener('click', function(){
+    var taps=Object.keys(s.taps).map(function(id){ var x=s.taps[id]; return { id:id, signal:x.v==='more'?'more_like_this':'not_for_me', issue:x.issue, at:x.at, title:x.title, creator:x.creator, platform:x.platform, tags:x.tags }; });
+    var opened=Object.keys(s.opened).map(function(id){ var x=s.opened[id]; return { id:id, issue:x.issue, at:x.at, title:x.title }; });
+    var json=JSON.stringify({ kind:'enough-taps', version:1, exported_at:new Date().toISOString(), taps:taps, opened:opened }, null, 2);
+    var n=taps.length+' tap'+(taps.length===1?'':'s')+' and '+opened.length+' opened';
+    function fallback(){ box.hidden=false; box.value=json; box.focus(); box.select(); st.textContent='Copy failed, so here it is. Select all and copy ('+n+').'; }
+    if(navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(json).then(function(){ st.textContent='Copied '+n+'. Paste it to your agent.'; }, fallback);
+    } else fallback();
+  });
+})();</script>
+</body>
+</html>

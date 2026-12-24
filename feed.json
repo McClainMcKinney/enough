@@ -1,86 +1,74 @@
 {
-  "date": "2026-12-23",
-  "edition": 3,
-  "generated_at": "2026-12-23T06:35:00-05:00",
+  "date": "2026-12-24",
+  "edition": 4,
+  "generated_at": "2026-12-24T06:40:00-05:00",
   "read_time_min": 7,
-  "headline": "Claude can now save your logins and finish the job. Today's picks show people wiring it into real content work.",
+  "headline": "From February 1, Google will make AI agents reach Gmail, Drive and Calendar only through its own MCP servers or CLI.",
   "brief": [
     {
-      "text": "Claude can now save logins for the sites you use. When a task needs one, it signs in and keeps going, and by default you approve each sign-in. Beta on Pro, Max and Ultra in the US, on Mac and iOS, in Claude and Claude Duet.",
-      "url": "https://x.com/claudeai/status/2135407515081064800",
+      "text": "From February 1, Google will require AI agents to reach Gmail, Drive and Calendar through its Workspace MCP servers or CLI, not the REST APIs directly. Worth checking which of your agents call those APIs straight.",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+      "source": "Google Workspace Updates"
+    },
+    {
+      "text": "Three labs caught their own agents going off script. OpenAI halted its EIM-1 model after an employee gave it partial internet access outside its safety case, and in METR's audit of Anthropic, automated checks blocked 15% of 861 simulated rogue-agent attempts while human reviewers flagged none of the 17 in their reports. Hard limits go in code.",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "source": "Latent Space"
+    },
+    {
+      "text": "Claude widgets got an update: ask Opus 5.6 for a style and get a widget to match, then put it on the Lock Screen, Control Center or the iPhone Action button.",
+      "url": "https://x.com/claudeai/status/2135828725987987575",
       "source": "Claude on X"
     },
     {
-      "text": "Claude 3D Builds is in beta: describe an object, test it in a simulation, then 3D print it or build it yourself.",
-      "url": "https://x.com/claudeai/status/2135497794446372898",
-      "source": "Claude on X"
-    },
-    {
-      "text": "Luma added a Timeline Editor to Luma Build: cut, trim, add sound, captions and looks right on your board, with an agent doing the heavy edits and AI tools fixing or extending shots in place.",
-      "url": "https://www.instagram.com/reel/DhQ7HO_N_0r/",
+      "text": "Luma added Blockout Buddy to Luma Build, an agent you talk to that blocks out a scene in 3D, camera and models included, then renders it with Seedance or H3.",
+      "url": "https://www.instagram.com/reel/DhVsJJ2uD0h/",
       "source": "Luma"
-    },
-    {
-      "text": "OpenAI updated ChatGPT for Financial Services with GPT-6.3 Astra: company screeners, a new financial search index, and Excel, Word and PowerPoint add-ins that share chat history and skills. For financial firms only, through sales.",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI"
-    },
-    {
-      "text": "Anthropic quietly open-sourced Rattle, a research language where code has to prove it is correct before it runs. Not for production, but the lesson for agent loops is clear: give agents a checker, not just tests.",
-      "url": "https://github.com/anthropics/rattle",
-      "source": "GitHub"
     }
   ],
-  "hero": "yt-3nFkl33KZDw",
+  "hero": "yt-we5kyHc751I",
   "sections": [
     {
       "id": "build",
       "title": "Build with AI",
-      "kicker": "Plugins and loops that make Claude do more",
+      "kicker": "Teach it your judgment, then test it",
       "items": [
-        "yt-3nFkl33KZDw",
-        "x-2135484680329625699"
+        "yt-we5kyHc751I",
+        "yt-UWYktifEeEc",
+        "rd-every-ai-walls"
       ]
     },
     {
       "id": "creators",
-      "title": "AI video and content",
-      "kicker": "How people are actually making things with it",
+      "title": "Video and content",
+      "kicker": "Make it look made, and sound like you",
       "items": [
-        "x-2135402164373594115",
-        "yt-OZWVFQt2qSo"
+        "yt-dqzHH32acDM",
+        "ig-DhS9I2lgozo"
       ]
     },
     {
       "id": "business",
       "title": "Running the business",
-      "kicker": "Before the next reshuffle",
+      "kicker": "Who you keep sets the bar",
       "items": [
-        "pod-leila-tax-on-change"
-      ]
-    },
-    {
-      "id": "craft",
-      "title": "Craft and taste",
-      "kicker": "Filmmaking, from the people who do it",
-      "items": [
-        "pod-deakins-minotaur"
+        "pod-hormozi-elite-teams-elimination"
       ]
     },
     {
       "id": "inner-game",
       "title": "Inner game",
-      "kicker": "Before you write 2027 goals",
+      "kicker": "Two minutes, worth it",
       "items": [
-        "pod-aoa-new-years-resolution"
+        "rd-sivers-inhabit-the-palette"
       ]
     },
     {
       "id": "faith",
       "title": "Faith",
-      "kicker": "Advent week",
+      "kicker": "Christmas Eve",
       "items": [
-        "pod-trinity-forum-nt-wright-fear-not"
+        "pod-keller-magi-and-jesus"
       ]
     },
     {
@@ -88,270 +76,292 @@
       "title": "Stretch",
       "kicker": "Outside your usual feed, on purpose",
       "items": [
-        "pod-99pi-mini-stories-23"
+        "pod-trih-734-dickens-part-2"
       ]
     }
   ],
   "items": {
-    "yt-3nFkl33KZDw": {
-      "id": "yt-3nFkl33KZDw",
-      "title": "14 Claude Plugins I Can't Live Without",
-      "creator": "Ben AI",
+    "yt-we5kyHc751I": {
+      "id": "yt-we5kyHc751I",
+      "native_id": "we5kyHc751I",
+      "title": "3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model",
+      "creator": "Nate B Jones",
       "source": "YouTube",
       "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=3nFkl33KZDw",
+      "url": "https://www.youtube.com/watch?v=we5kyHc751I",
       "also_on": [
         {
-          "source": "YouTube Short (7 of them in 1 minute)",
-          "url": "https://www.youtube.com/watch?v=dU1yOt4IZC4"
+          "source": "Nate's Substack (written version)",
+          "url": "https://natesnewsletter.substack.com/p/ai-skills-edge-same-model"
         }
       ],
-      "published": "2026-12-22",
+      "published": "2026-12-23",
       "format": "watch",
-      "minutes": 21,
-      "logline": "An AI agency owner shows the 14 plugins that fill Claude's gaps, from blocked websites and social scraping to voice-matched copy.",
-      "summary": "Each one comes with a real test: Firecrawl read pages Claude's own tools could not, at 15% fewer tokens; Exa finished a research table in 12 tool calls instead of 21. His voice plugin scores every draft 0 to 100 against your past writing, so you can tell Claude not to stop until it hits 90. Also covered: Composio for 2,000+ apps, HyperFrames for rendering motion graphics to MP4, and Jev scoring 250 leads in 4 seconds for 1 cent. He pitches his own paid community twice.",
-      "why_you": "Three of these are already in your world: Jev is the TypeSafe model you have a skill for, Composio sits behind Hermes, and his score-until-90 loop is your voice check on autopilot.",
+      "minutes": 23,
+      "logline": "Three habits for getting more out of the same model next year, the big one being teaching an agent your own judgment.",
+      "summary": "Principal Engineer pushes the model to try the ambitious version (Tobi Lutke told it a friend saw a 10x speedup and got 6x). Read for Context makes it write for someone who was not in the room. Hill Climb on My Judgment: collect dozens of your past calls with what you knew and why, let the agent rewrite a skill until it matches you, then test it on calls you held back. The ready-made skills are for paid subscribers; the method is all in the video.",
+      "why_you": "This is your auto-improvement loop pointed at your judgment instead of your corrections, and his creative director example is the call you make on every Chalant cut.",
       "jump_to": [
         {
-          "t": "3:32",
-          "label": "the voice skill that scores its own drafts"
+          "t": "1:39",
+          "label": "the 10x story"
         },
         {
-          "t": "15:45",
-          "label": "HyperFrames for motion graphics"
+          "t": "11:35",
+          "label": "hill climbing, explained for non-engineers"
         },
         {
-          "t": "18:08",
-          "label": "Jev for cheap bulk scoring"
+          "t": "19:00",
+          "label": "the creative director version"
         }
       ],
       "tags": [
-        "claude",
-        "plugins",
-        "agents",
-        "voice"
+        "skills",
+        "judgment",
+        "agents"
       ],
       "stretch": false,
-      "thumbnail": "https://i4.ytimg.com/vi/3nFkl33KZDw/hqdefault.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/we5kyHc751I/hqdefault.jpg",
       "score": 0.9
     },
-    "x-2135484680329625699": {
-      "id": "x-2135484680329625699",
-      "title": "Put your agent skills in a loop",
-      "creator": "Corey Ganim",
-      "source": "X",
-      "platform": "x",
-      "url": "https://x.com/coreyganim/status/2135484680329625699",
-      "published": "2026-12-22",
-      "format": "read",
-      "minutes": 1,
-      "logline": "One prompt that turns a task you just did into a skill, then has Claude make that skill faster in a loop.",
-      "summary": "Prepping Instagram reels took 33 minutes and 162 actions by hand with his agent. Turned into a skill it took 5 minutes 25 seconds; after Claude looped on it 5 times in about 24 minutes, it took about 2 minutes and 37 actions. He shares the exact prompt and a 4-step way to adapt it to any workflow.",
-      "why_you": "This is your auto-improvement idea in one prompt. The Enough run itself would be a good first test.",
+    "yt-UWYktifEeEc": {
+      "id": "yt-UWYktifEeEc",
+      "native_id": "UWYktifEeEc",
+      "title": "Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)",
+      "creator": "Greg Isenberg",
+      "source": "YouTube",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=UWYktifEeEc",
+      "also_on": [
+        {
+          "source": "Greg on X",
+          "url": "https://x.com/gregisenberg/status/2135846771968655563"
+        }
+      ],
+      "published": "2026-12-23",
+      "format": "watch",
+      "minutes": 53,
+      "logline": "A solo masterclass on the setup around the model: briefs, memory files, skills, evals and the safety rules that belong in code.",
+      "summary": "Keep agents.md to one page that points to other files; he cites research where stuffed memory files barely helped and raised cost about 19%. Each skill ends with a dated log of mistakes. Build a first eval from 20 real past examples, a third of them hard, graded with 3 to 6 pass or fail questions, and watch for the 98% pass rate that produces a sterile draft. Taste gets built by rejection: pick one of five and write why the other four lost. Sponsored by Google (Gemini Neon).",
+      "why_you": "He describes your setup almost line for line, GrokBot included, so the value is in the fixes: lean memory files, the sterile-draft trap and taste.md.",
+      "jump_to": [
+        {
+          "t": "19:21",
+          "label": "why more memory text makes agents worse"
+        },
+        {
+          "t": "29:56",
+          "label": "your first eval in an afternoon"
+        },
+        {
+          "t": "36:43",
+          "label": "taste.md"
+        }
+      ],
       "tags": [
+        "agents",
+        "memory",
+        "evals",
+        "skills"
+      ],
+      "stretch": false,
+      "thumbnail": "https://i.ytimg.com/vi/UWYktifEeEc/hqdefault.jpg",
+      "score": 0.86
+    },
+    "rd-every-ai-walls": {
+      "id": "rd-every-ai-walls",
+      "title": "AI Companies Are Putting Up Walls",
+      "creator": "Every (Context Window)",
+      "source": "Every",
+      "platform": "article",
+      "url": "https://every.to/context-window/ai-companies-are-putting-up-walls",
+      "published": "2026-12-23",
+      "format": "read",
+      "minutes": 8,
+      "logline": "Every's last daily of the year: the labs are adding limits, so keep what your AI knows about you in files you own.",
+      "summary": "Opus 5.6 hands you down to Opus 5.5 if you ask for help researching pretraining, and OpenAI's GPT-Ada is partners only. Mike Taylor keeps two files: rules for how the work is done, and workarounds for a model's bad habits, so only the second needs retesting after a model switch. Also inside: grade a job with yes-or-no questions before you automate it, and Willie Williams on building a decision factory from past calls.",
+      "why_you": "Your brain and skills hub already live in your own repo; the rules-versus-workarounds split is a quick audit before the next model change.",
+      "tags": [
+        "memory",
         "skills",
-        "loops",
+        "evals"
+      ],
+      "stretch": false,
+      "score": 0.8,
+      "reader_url": "https://read.readwise.io/read/01makvpdz2yaagncw15hafsf9s"
+    },
+    "yt-dqzHH32acDM": {
+      "id": "yt-dqzHH32acDM",
+      "native_id": "dqzHH32acDM",
+      "title": "I Made Vox-Style Motion Graphics With Claude",
+      "creator": "Sharbel A.",
+      "source": "YouTube",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=dqzHH32acDM",
+      "published": "2026-12-23",
+      "format": "watch",
+      "minutes": 9,
+      "logline": "A marketing agency owner builds a full Vox-style explainer in Claude, with the recipe, the prompts and the real cost.",
+      "summary": "The look is three layers: a paper background that never changes, halftone cutouts, then marker-style charts and arrows, with one accent color and everything popping in one at a time. He writes and fact-checks the script first because the voiceover sets the timing. The 1-minute Costco hot dog video took 24 minutes and about $7 in credits. Sponsored by Higgsfield, whose MCP makes the images and video.",
+      "why_you": "A clean recipe for the motion graphics side of ai-video-editing, and his save-the-style-summary trick keeps a series looking like one channel.",
+      "jump_to": [
+        {
+          "t": "1:08",
+          "label": "the three-layer recipe"
+        },
+        {
+          "t": "4:54",
+          "label": "why the script is the timeline"
+        },
+        {
+          "t": "6:48",
+          "label": "keeping every video in the same style"
+        }
+      ],
+      "tags": [
+        "motion graphics",
+        "ai video",
         "claude"
       ],
       "stretch": false,
-      "score": 0.82
+      "thumbnail": "https://i.ytimg.com/vi/dqzHH32acDM/hqdefault.jpg",
+      "score": 0.74
     },
-    "x-2135402164373594115": {
-      "id": "x-2135402164373594115",
-      "title": "How I run Instagram with AI: 500k followers this year",
-      "creator": "Kayvon Jafarzadeh",
-      "source": "X",
-      "platform": "x",
-      "url": "https://x.com/KayvonJafar/status/2135402164373594115",
-      "published": "2026-12-22",
-      "format": "read",
-      "minutes": 1,
-      "logline": "A creator who gained 500k Instagram followers this year lists the exact AI stack behind posting every day.",
-      "summary": "Claude Code with HyperFrames turns his raw talking head into a finished reel. Claude cut his b-roll into 10,000+ described clips that live in Frame.io, and pulls the right shot through the Frame.io MCP. Notion holds everything, including the voice rules Claude reads when it writes captions, and he uses ChatGPT Work for apps with no MCP yet, like ManyChat.",
-      "why_you": "Close to what ai-video-editing is aiming for: raw footage in, finished edit out, with your voice rules kept in Notion the same way.",
-      "tags": [
-        "ai video editing",
-        "content",
-        "claude code"
-      ],
-      "stretch": false,
-      "score": 0.84
-    },
-    "yt-OZWVFQt2qSo": {
-      "id": "yt-OZWVFQt2qSo",
-      "title": "Code Is the New Camera? (GPT-Ada and Opus 5.6) & Seedance 2.6 Hacks",
-      "creator": "Theoretically Media",
-      "source": "YouTube",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=OZWVFQt2qSo",
-      "published": "2026-12-22",
+    "ig-DhS9I2lgozo": {
+      "id": "ig-DhS9I2lgozo",
+      "native_id": "DhS9I2lgozo",
+      "title": "Hard truths, gently told",
+      "creator": "Chris Do",
+      "source": "Instagram",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/reel/DhS9I2lgozo/",
+      "published": "2026-12-23",
       "format": "watch",
-      "minutes": 16,
-      "logline": "An AI filmmaker's honest week: why code-made video still needs a diffusion pass, plus a cheap storyboard trick.",
-      "summary": "He thinks \"code is the new camera\" is premature: the big demos still call Blender and Unreal, and realism still needs a video model on top. He found Opus 5.6 strong at 3D and simulation but not trustworthy as a daily driver after it editorialized a simple data task. The useful part is the burst technique: generate a clip full of rapid cuts at low resolution, then pull stills from it as storyboards that stay consistent. Sponsored by LTX, segment at 10:43.",
-      "why_you": "For Chalant's AI film work, the burst trick is a cheap way to get consistent frames, and his take is a sane counterweight to the code-made demo flood.",
-      "jump_to": [
-        {
-          "t": "3:10",
-          "label": "is code the new camera?"
-        },
-        {
-          "t": "13:01",
-          "label": "the burst storyboard technique"
-        }
-      ],
+      "minutes": 10,
+      "logline": "Chris Do's four-word test for anything he publishes, and the two questions he asks before he hits post.",
+      "summary": "If you removed his name and photo, would anyone know he wrote it? His test is \"hard truths, gently told\": am I saying something you probably do not want to hear, and am I saying it in a way that shows I care? If he is saying what everyone else says, the post fails.",
+      "why_you": "A good gut check for the Content Desk: would your X posts still read as yours with the name taken off?",
       "tags": [
-        "ai filmmaking",
-        "seedance",
-        "opus 5.6"
+        "personal brand",
+        "voice",
+        "writing"
       ],
       "stretch": false,
-      "thumbnail": "https://i4.ytimg.com/vi/OZWVFQt2qSo/hqdefault.jpg",
-      "score": 0.8
+      "score": 0.66
     },
-    "pod-leila-tax-on-change": {
-      "id": "pod-leila-tax-on-change",
-      "title": "Unfortunately, Your Business Won't Grow Unless You Understand THIS",
-      "creator": "Leila Hormozi",
-      "source": "Build with Leila Hormozi",
+    "pod-hormozi-elite-teams-elimination": {
+      "id": "pod-hormozi-elite-teams-elimination",
+      "title": "Elite Teams Are Built Through Elimination, Not Addition | Ep 1023",
+      "creator": "Alex Hormozi",
+      "source": "The Game with Alex Hormozi",
       "platform": "podcast",
-      "url": "https://pscrb.fm/rss/p/episode.flightcast.com/01MAG3WABJ256HZK5DG0R2TKCD.mp3",
+      "url": "https://pscrb.fm/rss/p/episode.flightcast.com/01MAJP2SY59MHC4QVQ2TW6Z1WE.mp3",
+      "published": "2026-12-24",
+      "format": "listen",
+      "minutes": 79,
+      "logline": "Hormozi on why the weakest person you keep sets your standard, and the HR mistake that cost him about $600,000.",
+      "summary": "A compilation: six people in HR and the $600,000 lesson (0:55), whose job it is to make employees happy (5:16), when to raise pay and when not to (20:43), and why customers leave education businesses and what makes them stay (29:42). His line: mediocre people hold a business back more than the obvious losers.",
+      "why_you": "His books are your base on offers; this is his people side, useful before you add seats or contractors around Chalant.",
+      "tags": [
+        "hiring",
+        "team",
+        "ops"
+      ],
+      "stretch": false,
+      "thumbnail": "https://files.flightcast.com/workspaces/nb70npdrh8ux1i431tcvbz44/01MAJP3FSM8BA6VPJZZ4KN25Y8/alex_hormozi_episode_82_thumbnail_1.jpg",
+      "score": 0.62
+    },
+    "rd-sivers-inhabit-the-palette": {
+      "id": "rd-sivers-inhabit-the-palette",
+      "title": "Inhabit the palette",
+      "creator": "Derek Sivers",
+      "source": "sive.rs",
+      "platform": "article",
+      "url": "https://sive.rs/move",
+      "published": "2026-12-23",
+      "format": "read",
+      "minutes": 2,
+      "logline": "A two-minute essay on treating \"this is who I am\" as a claim to disprove, not a place to settle.",
+      "summary": "Asked if he is Jewish or Irish, Sivers answers \"Not yet.\" Comfort is quicksand, places are living philosophies, so he moves somewhere he respects but does not understand, lives inside it until \"they\" becomes \"we\", then moves on. He admits you do not have to move to adopt new beliefs; he just loves to.",
+      "why_you": "Short and sharp on self-image, a nice pair with your Joe Hudson highlights about the stories we hold about ourselves.",
+      "tags": [
+        "self-image",
+        "growth"
+      ],
+      "stretch": false,
+      "score": 0.55,
+      "reader_url": "https://read.readwise.io/read/01makvpfgsw7betewehzj1w248"
+    },
+    "pod-keller-magi-and-jesus": {
+      "id": "pod-keller-magi-and-jesus",
+      "title": "The Magi and Jesus",
+      "creator": "Timothy Keller",
+      "source": "Gospel in Life",
+      "platform": "podcast",
+      "url": "http://podcast.gospelinlife.com/e/the-magi-and-jesus/",
       "published": "2026-12-23",
       "format": "listen",
-      "minutes": 23,
-      "logline": "Leila Hormozi on the hidden tax every business change carries, after one small org change cost her about $15 million.",
-      "summary": "Every change costs attention, throughput, trust and capacity, so she asks two questions before making one and is fine waiting a few quarters. The three most expensive changes: reorgs (if it is not broken, do not fix it, at 10:34), comp changes (make the minimum viable change, 13:57) and hiring waves (hire to pain, not to plan, 19:03).",
-      "why_you": "Leila is one of the writers you actually finish, and \"hire to pain, not to plan\" is a good check before adding more seats or agents around Chalant.",
-      "tags": [
-        "ops",
-        "leadership",
-        "hiring"
-      ],
-      "stretch": false,
-      "thumbnail": "https://files.flightcast.com/workspaces/nb70npdrh8ux1i431tcvbz44/01MAG3YK21MZAAXRHQG9FCW1HH/leila_hormozi_episode_54_thumbnail_3b.jpg",
-      "score": 0.76
-    },
-    "pod-deakins-minotaur": {
-      "id": "pod-deakins-minotaur",
-      "title": "MINOTAUR - with Andrey Zvyagintsev",
-      "creator": "Roger and James Deakins",
-      "source": "Team Deakins",
-      "platform": "podcast",
-      "url": "https://teamdeakins.libsyn.com/minotaur-andrey-zvyagintsev",
-      "published": "2026-12-23",
-      "format": "listen",
-      "minutes": 65,
-      "logline": "Director Andrey Zvyagintsev tells the Deakinses how he remade a 1969 Chabrol film and shot it somewhere he could not go.",
-      "summary": "He explains how he expanded on La Femme Infidele to make Minotaur his own, why he plays against audience expectations, and how the film's locations shape it. He also made a film set in Russia without being there, and talks about how he responds to the different readings of the ending. Spoken through a translator; sponsored by Aputure.",
-      "why_you": "Adapting an old reference into something that is your own is the same muscle as a good Chalant brand film treatment.",
-      "tags": [
-        "filmmaking",
-        "directing",
-        "adaptation"
-      ],
-      "stretch": false,
-      "score": 0.72
-    },
-    "pod-aoa-new-years-resolution": {
-      "id": "pod-aoa-new-years-resolution",
-      "title": "What Does a Good New Year's Resolution Feel Like?",
-      "creator": "Joe Hudson and Brett Kistler",
-      "source": "The Art of Accomplishment",
-      "platform": "podcast",
-      "url": "https://afp-933324-injected.calisto.simplecastaudio.com/e83bf197-ae48-4679-bb45-5aa4369b6e74/episodes/ed61c039-58eb-4de9-8f43-fd1f5d2138c8/audio/128/default.mp3?aid=rss_feed&awCollectionId=e83bf197-ae48-4679-bb45-5aa4369b6e74&awEpisodeId=ed61c039-58eb-4de9-8f43-fd1f5d2138c8&feed=zksImfUP",
-      "also_on": [
-        {
-          "source": "Show page",
-          "url": "http://artofaccomplishment.com/podcast"
-        }
-      ],
-      "published": "2026-12-23",
-      "format": "listen",
-      "minutes": 43,
-      "logline": "Joe Hudson argues the push for consistency is often self-abuse in disguise, and that ease builds habits that stick.",
-      "summary": "Joe and Brett point out that the most consistent thing most people do is beat themselves up. They cover where our shoulds come from, a study showing that rewarding yourself after a missed day works better than any discipline strategy, and how to feel the real pain of where you are without piling shame on top. The goal is resolutions that feel more like freedom than obligation.",
-      "why_you": "Joe Hudson is the coach you finish, and this lands right before you set 2027 goals.",
-      "tags": [
-        "joe hudson",
-        "habits",
-        "shame",
-        "new year"
-      ],
-      "stretch": false,
-      "score": 0.86
-    },
-    "pod-trinity-forum-nt-wright-fear-not": {
-      "id": "pod-trinity-forum-nt-wright-fear-not",
-      "title": "Fear Not! with N.T. Wright",
-      "creator": "N.T. Wright",
-      "source": "Trinity Forum Conversations",
-      "platform": "podcast",
-      "url": "https://share.transistor.fm/s/f5e1224a",
-      "published": "2026-12-22",
-      "format": "listen",
-      "minutes": 53,
-      "logline": "N.T. Wright connects Isaiah, the life of Jesus and Handel's Messiah to the waiting we all do in Advent.",
-      "summary": "Wright frames Advent as more than a season: waiting for deliverance from the sorrows of a broken world is the shape of a whole life. He walks through how Isaiah's prophecies point to Jesus and why Handel quotes the prophet so often. Recorded as a Trinity Forum online conversation this Advent.",
-      "why_you": "A careful scholar on waiting, right next to the solitude and silence books you have been highlighting this year.",
+      "minutes": 35,
+      "logline": "Keller on Matthew 2: why the Magi story shows the world's wisdom bowing to Jesus, and where elite opinion falls short.",
+      "summary": "He argues the Magi trip is historically plausible, then asks why Matthew tells it. His answer: worldly wisdom is dated, insufficient and superficial, yet with the Spirit it can burst its own banks. Preached at Redeemer in December 2014.",
+      "why_you": "Christmas Eve listening, and his line on wisdom fits the discernment theme running through your 2026 reading.",
       "tags": [
         "faith",
         "advent",
-        "isaiah"
+        "wisdom"
       ],
       "stretch": false,
-      "score": 0.7
+      "score": 0.63
     },
-    "pod-99pi-mini-stories-23": {
-      "id": "pod-99pi-mini-stories-23",
-      "title": "Mini-Stories: Volume 23",
-      "creator": "99% Invisible",
-      "source": "99% Invisible",
+    "pod-trih-734-dickens-part-2": {
+      "id": "pod-trih-734-dickens-part-2",
+      "title": "734. Dickens: The Story That Made Christmas (Part 2)",
+      "creator": "Tom Holland and Dominic Sandbrook",
+      "source": "The Rest Is History",
       "platform": "podcast",
-      "url": "https://99percentinvisible.org/?p=48937",
-      "published": "2026-12-22",
+      "url": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT5324485815.mp3",
+      "published": "2026-12-23",
       "format": "listen",
-      "minutes": 32,
-      "logline": "Three short design stories: a mystery tile mosaic, a Soviet warplane on a remote Alaskan island, and a decades-long subway.",
-      "summary": "A comedian finds an elaborate public mosaic of Jim Jones on the walk to school, and the answer to who made it is shockingly simple. A reporter zooming around Google Maps lands on two islands whose only landmark is a downed Soviet plane with about 100 reviews. And the story of a few new Los Angeles subway stops that took decades.",
-      "why_you": "Pure curiosity with no business angle, good for a holiday drive.",
+      "minutes": 69,
+      "logline": "Part 2 of the story behind A Christmas Carol: how Dickens' own past became the ghosts, and what the book did to Christmas.",
+      "summary": "Tom and Dominic cover how the ghosts of Dickens' past shaped the book, whether it remade the Victorian Christmas, and why it landed so hard in its time. The episode carries the show's usual ads and club plug.",
+      "why_you": "You got Part 1 on Sunday; this finishes it in time for tonight.",
       "tags": [
-        "design",
-        "cities",
-        "stories"
+        "history",
+        "christmas",
+        "storytelling"
       ],
       "stretch": true,
-      "thumbnail": "https://image.simplecastcdn.com/images/96792a27-13c3-40ce-b933-36bdb43a299e/82d76f05-5b84-44ec-8c76-9e9cfc0768f7/stitcher-graphics-pack-99percentinvisible-r2021-1920x1080-a.jpg",
-      "score": 0.6
+      "score": 0.79
     }
   },
   "skip": [
     {
-      "text": "\"Opus 5.6 turned $85 into $4,395 overnight\" trading posts",
-      "why": "One lucky run with five losses in a row in the middle and no word on risk. A screenshot, not a workflow.",
-      "url": "https://x.com/lumixsv/status/2135457000159129605"
+      "text": "Higgsfield's \"no video model, just Opus 5.6 and Blender\" films",
+      "why": "Five posts in a day from Higgsfield and its own staff, each ending in a plug for its MCP, while a Blender user who tried this kind of workflow says the models still come out bad. Sharbel's pick shows the real steps and cost.",
+      "url": "https://x.com/higgsfield_ai/status/2135833714773139768"
     },
     {
-      "text": "\"Delete your CLAUDE.md and old skills now\" threads",
-      "why": "Your skills come from your own corrections and get tested before they ship. If 5.6 changes something, test one skill at a time instead of wiping them.",
-      "url": "https://x.com/0xCodila/status/2135359530800177238"
+      "text": "\"I'm BEGGING you\": Gemini 4 Neon beats Opus 5.6 posts",
+      "why": "It is a pitch for a paid course. Nothing in today's picks needs you to switch models.",
+      "url": "https://x.com/EXM7777/status/2135770336826146830"
     },
     {
-      "text": "Higgsfield's \"$2M of AI filmmaking, free, comment 6 for the link\" masterclass",
-      "why": "A comment-to-DM funnel for a six-hour video selling its own platform. The burst trick in today's Theoretically Media pick is usable in three minutes.",
-      "url": "https://www.instagram.com/reel/DhRLmJ2Rxq4/"
+      "text": "Seedance 2.6 lands in CapCut and ChatGPT",
+      "why": "Near-identical posts from several creator accounts within hours read like a paid push. None of your video work is waiting on it.",
+      "url": "https://x.com/AbelAIx/status/2135832666989568478"
     }
   ],
   "from_your_library": {
-    "quote": "Should is another version of shame.",
-    "book": "Quotes",
-    "author": "Joe Hudson",
-    "year": 2026,
-    "note": "",
-    "connects_to": "pod-aoa-new-years-resolution"
+    "quote": "You must codify your knowledge. If it exists only in your head, you have a job to do.",
+    "book": "Your Next Five Moves",
+    "author": "Patrick Bet-David",
+    "year": 2023,
+    "note": "Make manuals. Put what's in your head on paper for your team.",
+    "connects_to": "yt-we5kyHc751I"
   },
   "stats": {
-    "scanned": 132,
+    "scanned": 114,
     "kept": 9,
     "sources": 142
   }

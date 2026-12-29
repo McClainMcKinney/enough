@@ -1,61 +1,68 @@
 {
-  "date": "2026-12-28",
-  "edition": 7,
-  "generated_at": "2026-12-28T06:40:00-05:00",
+  "date": "2026-12-29",
+  "edition": 8,
+  "generated_at": "2026-12-29T06:45:00-05:00",
   "read_time_min": 8,
-  "headline": "Sahil Lavingia's team built the IRS's new mobile app in about three months, and he says Claude wrote most of it.",
+  "headline": "Anthropic confirmed a hidden device check ran in Claude Desktop for two weeks, switched it off, and says to update the app.",
   "brief": [
     {
-      "text": "Higgsfield released MCP 3.0 for Claude on Dec 27: /anime turns a script into long-form anime, /3d makes a 3D model from a photo, /use-roblox builds Roblox games, and /music and /sfx add sound. Its Instagram post says it works in ChatGPT too.",
-      "url": "https://x.com/higgsfield_ai/status/2137247790925578361",
-      "source": "Higgsfield on X"
+      "text": "Anthropic confirmed the Claude Desktop device check and removed it. From Dec 15 to 27 it ran on under 10% of Free, Pro, Max and Ultra accounts (not Team, the API or Claude Code in the terminal), collecting hashed device IDs, hardware, VPN and security settings, not chats. Update the app; stable 20.3155.2 drops the code. Yesterday's issue called the teardown unverified; it was real.",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "Claude Help Center"
     },
     {
-      "text": "Google is rolling out safeguards on its newest Gemini models (Carbon and Neon) that refuse requests aimed at breaking widely used encryption. Normal security work, like moving code to post-quantum encryption or security reviews, still works.",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "Google DeepMind blog"
+      "text": "OpenAI's Codex Cloud can now build an iPhone app from a description and show a live preview next to the chat, on desktop or on your phone, with no Xcode setup.",
+      "url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+      "source": "OpenAI Developers on X"
     },
     {
-      "text": "Goodfire, which builds tools to see what is happening inside AI models, raised a $200M Series C. In its new research on Kimi K3, 28.6% of replays from moments its probe flagged led to an attempted benchmark hack, against 1.1% from normal moments.",
-      "url": "https://latent.space/p/goodfire-2/",
-      "source": "Latent Space"
+      "text": "Sand AI open-sourced MAGI-2, a 482B-parameter video model that makes 540p and 720p clips with synced audio from text, an image or a video reference. Higgsfield released MAGI-2 Pro, a post-trained version it says acts more naturally, with open weights promised.",
+      "url": "https://x.com/SandAI_HQ/status/2137579376325886436",
+      "source": "Sand AI on X"
     }
   ],
-  "hero": "yt-wtEzkMzKj1A",
+  "hero": "x-2137577509336314159",
   "sections": [
     {
       "id": "build",
       "title": "Build with AI",
-      "kicker": "Safer agents, handier apps",
+      "kicker": "Taste written down, edits split three ways",
       "items": [
-        "yt-wtEzkMzKj1A",
-        "rd-every-irs-app-claude",
-        "yt-Wpu8ANU-iAY",
-        "yt-2hVMu9GBxDA"
+        "x-2137577509336314159",
+        "yt-r-36rTcO_h4",
+        "yt-azCr5vISa5Y"
       ]
     },
     {
       "id": "craft",
-      "title": "Craft",
-      "kicker": "For the next driving scene",
+      "title": "Craft and film",
+      "kicker": "Where AI video is earning",
       "items": [
-        "yt-tDdsZpeDLdQ"
+        "rd-latent-space-ai-media-2026"
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "kicker": "Keep the customers you have",
+      "items": [
+        "pod-hormozi-permanent-revenue"
       ]
     },
     {
       "id": "inner-game",
       "title": "Inner game",
-      "kicker": "Keep some of the hard thinking",
+      "kicker": "Change the room, not the effort",
       "items": [
-        "rd-newport-thinking-human"
+        "pod-hidden-brain-beyond-grit"
       ]
     },
     {
       "id": "faith",
       "title": "Faith",
-      "kicker": "Quiet, with kids in the house",
+      "kicker": "Already given",
       "items": [
-        "pod-comer-silence-family-life"
+        "pod-keller-bathed-in-blessing"
       ]
     },
     {
@@ -63,278 +70,240 @@
       "title": "Stretch",
       "kicker": "Outside your usual feed, on purpose",
       "items": [
-        "rd-gioia-youtube-algorithm"
+        "pod-99pi-time-flies"
       ]
     }
   ],
   "items": {
-    "yt-wtEzkMzKj1A": {
-      "id": "yt-wtEzkMzKj1A",
-      "title": "People Lost $16 Billion To Fraud In 2025. How Do You Protect Your Family In 2027?",
-      "creator": "Nate B Jones",
-      "source": "AI News & Strategy Daily",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=wtEzkMzKj1A",
-      "also_on": [
-        {
-          "source": "Nate's Substack (paid)",
-          "url": "https://natesnewsletter.substack.com/p/protect-family-business-ai-scams"
-        },
-        {
-          "source": "Sabrina Ramonov's 2-minute list",
-          "url": "https://www.youtube.com/watch?v=Pa_VzV6VRVY"
-        }
-      ],
-      "published": "2026-12-27",
-      "format": "watch",
-      "minutes": 17,
-      "logline": "Nate B Jones's plan to scam-proof your family and your business, built on five checks you rehearse while calm.",
-      "summary": "He opens with the trap: mom saved a scammer's \"new number\" months ago, so her careful call-back goes straight to the scammer. His five areas: check a request (call the old number when someone says theirs changed), plan for losing your phone (get passkeys in order), prune what apps and agents can read and send, lock down your router and keep smart devices apart, and rehearse what you would tell your bank. The skills kit is for his paid members; the checklist in the video is free.",
-      "why_you": "Your bots read your inbox and invoices, so his story about the invoice agent that \"can only open a ticket\" is the least-privilege check to run on Moneypenny and the CFO bot. The family part is a good talk for this week.",
-      "jump_to": [
-        {
-          "t": "1:42",
-          "label": "call the old number, not the new one"
-        },
-        {
-          "t": "7:38",
-          "label": "the invoice agent that could change a bank account"
-        },
-        {
-          "t": "13:09",
-          "label": "a calm script for calling your bank"
-        }
-      ],
-      "tags": [
-        "security",
-        "agents",
-        "family"
-      ],
-      "stretch": false,
-      "thumbnail": "https://i4.ytimg.com/vi/wtEzkMzKj1A/hqdefault.jpg",
-      "score": 0.88
-    },
-    "rd-every-irs-app-claude": {
-      "id": "rd-every-irs-app-claude",
-      "title": "Claude Wrote Most of an IRS App",
-      "creator": "Grant Harvey and Becky Isjwara",
-      "source": "Every: Context Window",
-      "platform": "article",
-      "url": "https://every.to/context-window/claude-wrote-most-of-an-irs-app",
-      "published": "2026-12-27",
+    "x-2137577509336314159": {
+      "id": "x-2137577509336314159",
+      "title": "My Claude Code harness: how I run it like a design studio",
+      "creator": "dsaltaren",
+      "source": "X article",
+      "platform": "x",
+      "url": "https://x.com/dsaltaren/status/2137577509336314159",
+      "published": "2026-12-28",
       "format": "read",
-      "minutes": 6,
-      "logline": "How Sahil Lavingia's team built the IRS's new app with Claude in three months, plus a trick for agents teaching agents.",
-      "summary": "Lavingia says Claude wrote most of the IRS's new mobile app, built in about three months on top of systems as old as a 1959 taxpayer database, with Claude reading 50,000 Jira tickets to explain decisions made before he joined. His advice: build the thing instead of pitching it. The workflow section has Codex teach Every's shared Slack agent a new skill and keep watching until it sticks. Also noted: Opus 5.6 writes plainer than earlier Claudes, so bring the voice yourself.",
-      "why_you": "Agent-teaches-agent is how your Chief of Staff could train the other GrokBot bots without you in the middle, and a plainer Opus 5.6 is one more reason your voice checks stay on.",
+      "minutes": 10,
+      "logline": "A designer's 47-day Claude Code setup that remembers his eye, hands jobs to briefed sub-chats, and checks the screen, not the code.",
+      "summary": "It starts with an agent that reported \"published\" twenty times while nothing on screen had changed. His fix is the setup around the model: about 300 short notes (mostly corrections, each saying where the fix lives and when to check), one parent chat per project that hands each job to a child chat with a five-line brief, and before and after screenshots on anything visual. His rule: write down what needs judgment, wire in what is a fact.",
+      "why_you": "It's your shared brain and Mac mini agents told by a designer. His \"progress is what you can see\" rule and five-line brief would drop straight into your skills and task cards.",
       "tags": [
-        "claude",
         "agents",
-        "case study"
+        "claude code",
+        "design",
+        "taste"
       ],
       "stretch": false,
-      "score": 0.84,
-      "reader_url": "https://read.readwise.io/read/01may5ab4s3w62kth7hch1k238"
+      "score": 0.9
     },
-    "yt-Wpu8ANU-iAY": {
-      "id": "yt-Wpu8ANU-iAY",
-      "title": "Claude's New Apps are Amazing (Use These 7)",
-      "creator": "Ben AI",
+    "yt-r-36rTcO_h4": {
+      "id": "yt-r-36rTcO_h4",
+      "title": "I Combined Claude, ChatGPT & Gemini (and Finally Solved Video Editing)",
+      "creator": "Riley Brown",
       "source": "YouTube",
       "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=Wpu8ANU-iAY",
-      "published": "2026-12-26",
-      "format": "watch",
-      "minutes": 15,
-      "logline": "Seven Claude desktop apps Ben AI's team uses daily, from an on-brand image and video studio to a sales calendar.",
-      "summary": "Claude can install an artifact as its own desktop app that uses your connectors and runs Claude on your plan. His team built a Grammarly-style rewrite bar, an inbox that drafts urgent replies in your tone, Media Studio (brand style kits plus Higgsfield models for thumbnails, carousels and shorts), a sales calendar that preps calls and drafts proposals, and a usage optimizer. Anthropic's own Sift (rules that file your downloads, with undo) and Vitals (what is slowing your Mac) round it out. He plugs his paid accelerator, and Media Studio needs a paid Higgsfield account.",
-      "why_you": "Media Studio is your Chalant style-kit idea as a clickable app someone could use without prompting, and Sift is a free fix for a messy Downloads folder.",
-      "jump_to": [
-        {
-          "t": "4:33",
-          "label": "Media Studio: brand kits plus Higgsfield"
-        },
-        {
-          "t": "8:00",
-          "label": "the sales calendar that preps every call"
-        },
-        {
-          "t": "12:33",
-          "label": "Sift, Anthropic's file-rules app"
-        }
-      ],
-      "tags": [
-        "claude",
-        "apps",
-        "brand"
-      ],
-      "stretch": false,
-      "thumbnail": "https://i4.ytimg.com/vi/Wpu8ANU-iAY/hqdefault.jpg",
-      "score": 0.8
-    },
-    "yt-2hVMu9GBxDA": {
-      "id": "yt-2hVMu9GBxDA",
-      "title": "Personal Agents, Clearly Explained for 2027: Grok Bot, Muse, Dots, Duet, Instinct | Josh Elman",
-      "creator": "Peter Yang with Josh Elman",
-      "source": "Behind the Craft",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=2hVMu9GBxDA",
+      "url": "https://www.youtube.com/watch?v=r-36rTcO_h4",
       "also_on": [
         {
-          "source": "Peter Yang's Substack",
-          "url": "https://creatoreconomy.so/p/how-much-should-you-trust-your-ai-agent-josh-elman"
+          "source": "Riley's 6-reason post on X",
+          "url": "https://x.com/rileybrown/status/2137649028879859923"
         }
       ],
-      "published": "2026-12-27",
+      "published": "2026-12-28",
       "format": "watch",
-      "minutes": 45,
-      "logline": "An a16z partner sorts personal agents into three kinds and explains why trust, not saved time, will pick the winners.",
-      "summary": "Josh Elman's three types: one ongoing relationship (Instinct, Muse), a team of named agents (Grok Bot), and a front door that coordinates the rest (Dots, Duet). He argues agents are becoming the internet's new front door, that people don't really use AI to save time, and that proactive can tip into pushy. There is a section on being careful with agents in group chats. Peter's post has a Riverside sponsor read.",
-      "why_you": "You run the team-of-named-bots model in GrokBot; this is a calm outside look at when that beats one agent that does it all.",
+      "minutes": 40,
+      "logline": "Riley Brown has Codex, Claude Code and Gemini cut the same intro side by side, then keeps the best one.",
+      "summary": "He runs all three agents from T3 Code, a free app that uses the subscriptions you already pay for. In his test GPT-6.3 Astra made the best cut because it can hear the audio, Opus 5.6 came close but left choppy gaps, and Gemini 4 Neon trailed. Then he had Astra hand a 3D MacBook shot to Claude and cut it in, and he leaves timed edit notes from his phone. The video archive he uses, v2.video, is his own product.",
+      "why_you": "Straight input for your ai-video-editing skill: his note that Opus is weak on audio timing is worth testing on the next Chalant rough cut before Claude touches dialogue.",
       "jump_to": [
         {
-          "t": "0:00",
-          "label": "the 3 types of personal agents"
+          "t": "6:52",
+          "label": "one prompt, three models, same edit"
         },
         {
-          "t": "8:35",
-          "label": "proactive vs. aggressive"
+          "t": "14:38",
+          "label": "where Opus falls short: sound"
         },
         {
-          "t": "28:45",
-          "label": "agents in your group chats"
+          "t": "16:15",
+          "label": "handing a 3D shot to Claude"
         }
       ],
       "tags": [
-        "agents",
-        "grok bot",
-        "duet"
+        "ai video editing",
+        "claude code",
+        "codex"
       ],
       "stretch": false,
-      "thumbnail": "https://i.ytimg.com/vi/2hVMu9GBxDA/hqdefault.jpg",
-      "score": 0.76
+      "thumbnail": "https://i4.ytimg.com/vi/r-36rTcO_h4/hqdefault.jpg",
+      "score": 0.85
     },
-    "yt-tDdsZpeDLdQ": {
-      "id": "yt-tDdsZpeDLdQ",
-      "title": "5 Ways To Shoot Car Scenes",
-      "creator": "In Depth Cine",
-      "source": "YouTube",
+    "yt-azCr5vISa5Y": {
+      "id": "yt-azCr5vISa5Y",
+      "title": "All My Marketing Runs on This AI Brain (Copy It Free)",
+      "creator": "James Dickerson",
+      "source": "The Boring Marketer",
       "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=tDdsZpeDLdQ",
-      "published": "2026-12-27",
+      "url": "https://www.youtube.com/watch?v=azCr5vISa5Y",
+      "published": "2026-12-29",
       "format": "watch",
       "minutes": 16,
-      "logline": "A working DP ranks five ways to shoot car scenes by budget, from one handheld camera to a Russian Arm car.",
-      "summary": "Handheld from the passenger seat (an FX3 on active stabilization, or braced on an apple box) for a documentary feel. Car mounts on speedrail with a hostess tray and hood mount, a rotating polarizer for the glass, and 20 to 30 minutes per rig move, so pre-rig your angles. Then a parked car with moving lights, a process trailer (permits, police, mostly profile and rear angles), and an arm car with five specialists.",
-      "why_you": "Next time a Chalant brand film has a driving scene, this is the budget ladder to price from before you call a grip.",
+      "logline": "James Dickerson's marketing brain: one folder Claude and Codex both read, with a goal, bets, and a judge that checks what worked.",
+      "summary": "Plain Claude told him to buy Meta ads; Claude reading his folder told him to repeat the free download that got 780 subscribers in four weeks. The folder holds what is true about the business and a memory of what was tried and what happened, and every bet gets a check date. The judge is a small program that only does math: it compared the result to 250 past four-week stretches before calling it real. The folder is free for your email.",
+      "why_you": "Your shared brain logs decisions and outcomes; his judge is the piece that decides which outcomes are real before they turn into lessons.",
       "jump_to": [
         {
-          "t": "0:38",
-          "label": "handheld, the solo setup"
+          "t": "3:09",
+          "label": "memory: what you tried and what it did"
         },
         {
-          "t": "3:12",
-          "label": "car mounts and what they cost in time"
+          "t": "6:56",
+          "label": "the judge that does only math"
+        },
+        {
+          "t": "12:15",
+          "label": "his Monday page"
         }
       ],
       "tags": [
-        "cinematography",
-        "production"
+        "shared brain",
+        "marketing",
+        "agents"
       ],
       "stretch": false,
-      "thumbnail": "https://i1.ytimg.com/vi/tDdsZpeDLdQ/hqdefault.jpg",
-      "score": 0.7
+      "thumbnail": "https://i4.ytimg.com/vi/azCr5vISa5Y/hqdefault.jpg",
+      "score": 0.82
     },
-    "rd-newport-thinking-human": {
-      "id": "rd-newport-thinking-human",
-      "title": "Thinking is Wondrously Human",
-      "creator": "Cal Newport",
-      "source": "calnewport.com",
+    "rd-latent-space-ai-media-2026": {
+      "id": "rd-latent-space-ai-media-2026",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "creator": "Latent Space",
+      "source": "Latent Space",
       "platform": "article",
-      "url": "https://calnewport.com/thinking-is-wondrously-human/",
+      "url": "https://latent.space/p/ai-media-2026/",
       "published": "2026-12-28",
       "format": "read",
-      "minutes": 3,
-      "logline": "Cal Newport on a listener who learned Shakespeare one play a month, and why mental strain is worth keeping.",
-      "summary": "For each play, Steve read a student edition, then listened to a podcast episode, then watched a performance, and he finished the year at the Globe. Newport's point: the friction of focused thinking is where you come alive, and handing every plan and message to chatbots may one day look like avoiding all exercise.",
-      "why_you": "A short counterweight for someone who hands a lot to agents, and a simple shape for one hard learning project in 2027.",
+      "minutes": 9,
+      "logline": "A year-end map of where AI video found paying audiences in 2026, and where platforms started pushing back.",
+      "summary": "AI went from 3% to 67% of new releases on leading microdrama apps outside China between Q1 and Q3, though live-action titles held their audience longer. Netflix paid a reported $587M for Ben Affleck's InterPositive, a 16-person startup whose models relight and reframe footage shot on set. Spotify, Apple Music and Bandcamp all added labels, filters or bans for AI music. Sponsored by Union.ai.",
+      "why_you": "The InterPositive deal says the money is in tools that work on real footage, which is where Chalant shoots.",
       "tags": [
-        "deep work",
-        "learning"
+        "ai filmmaking",
+        "industry"
       ],
       "stretch": false,
-      "score": 0.66,
-      "reader_url": "https://read.readwise.io/read/01may5acm10zd4ebvhr1hz3rth"
+      "score": 0.74,
+      "reader_url": "https://read.readwise.io/read/01mb0qpkmm47bnrcq4n4g9d40a"
     },
-    "pod-comer-silence-family-life": {
-      "id": "pod-comer-silence-family-life",
-      "title": "Conversation | How to Find Silence and Stillness in Family Life",
-      "creator": "John Mark Comer and Sarah Cowan Johnson",
-      "source": "Practicing the Way",
+    "pod-hormozi-permanent-revenue": {
+      "id": "pod-hormozi-permanent-revenue",
+      "title": "How to Get So Rich in 2027 That It Feels ILLEGAL | Ep 1024",
+      "creator": "Alex Hormozi",
+      "source": "The Game with Alex Hormozi",
       "platform": "podcast",
-      "url": "https://redcircle.com/shows/8348d458-b87c-4c2e-af25-08feaf0c3ebf/episodes/3a2f688c-b17c-4563-a67e-f558398163df",
+      "url": "https://pscrb.fm/rss/p/episode.flightcast.com/01MAZN29ZQRQCCTP0JBJX790D5.mp3",
+      "published": "2026-12-29",
+      "format": "listen",
+      "minutes": 24,
+      "logline": "Hormozi on why keeping customers beats getting more, and the math that turns one customer's cost into company value.",
+      "summary": "He looks for businesses that keep at least 90% of their revenue every year, then shows how what you pay to win a customer turns into business value, with investors or bootstrapped. He ends on protecting that math from rising costs and hiring bottlenecks. Chapters: 01:54 permanent revenue, 04:54 the wealth equation, 13:37 the bootstrapped version.",
+      "why_you": "Chalant runs on repeat clients; his 90% test is a quick way to see which accounts renew and which you keep winning again from scratch.",
+      "tags": [
+        "retention",
+        "business"
+      ],
+      "stretch": false,
+      "score": 0.66
+    },
+    "pod-hidden-brain-beyond-grit": {
+      "id": "pod-hidden-brain-beyond-grit",
+      "title": "You 2.0: Beyond Grit",
+      "creator": "Shankar Vedantam with Angela Duckworth",
+      "source": "Hidden Brain",
+      "platform": "podcast",
+      "url": "https://www.hiddenbrain.org/podcast/you-2-0-beyond-grit",
       "published": "2026-12-28",
       "format": "listen",
-      "minutes": 56,
-      "logline": "John Mark Comer and Sarah Cowan Johnson on finding silence and stillness when family life leaves no free hours.",
-      "summary": "They talk about how contemplative practice fits each stage of family life, simple ways children can notice God's presence at different ages, three phases of spiritual growth, and the creativity parents need to find quiet. A question and answer time follows. It goes with Comer's new book, Into the Quiet.",
-      "why_you": "Silence and solitude are most of what you highlight lately (Barton, Gibson); this is the practical, family-sized version.",
+      "minutes": 89,
+      "logline": "Angela Duckworth, who made grit famous, on why white-knuckling stopped working for her and changing the situation did.",
+      "summary": "Her research showed sustained effort predicts success, from West Point cadets to spelling bee finalists. Then the 2008 crisis, early parenting and two driven careers pushed her and her marriage to the edge, and grit alone did not fix it. Her newer work: cues, culture and support shape behavior more than willpower. Martin Seligman takes listener questions on agency and optimism in the second half. It opens a month-long series.",
+      "why_you": "Design the room before you ask more of yourself: a good frame for planning 2027, and the same idea as the Peyton Welch line below.",
       "tags": [
-        "faith",
-        "silence",
-        "family"
+        "habits",
+        "new year",
+        "effort"
       ],
       "stretch": false,
-      "score": 0.68
+      "score": 0.66
     },
-    "rd-gioia-youtube-algorithm": {
-      "id": "rd-gioia-youtube-algorithm",
-      "title": "How I Fought the YouTube Algorithm (and Won)",
-      "creator": "Ted Gioia",
-      "source": "The Honest Broker",
-      "platform": "substack",
-      "url": "https://www.honest-broker.com/p/how-i-fought-the-youtube-algorithm",
-      "published": "2026-12-26",
-      "format": "read",
-      "minutes": 8,
-      "logline": "Ted Gioia on wiping his YouTube history and training the algorithm to serve smart videos instead of junk.",
-      "summary": "He erased his history, then watched and subscribed to channels he trusts (Criterion, London Review of Books, musicians, venues). Anything mindless he watches signed out so it never trains his feed, because the algorithm has a strong recency bias: one SNL clip while signed in flooded him with sketches. Two years in, he says his recommendations beat any streamer's.",
-      "why_you": "The same idea as Enough, applied to the one feed you still open: if you watch YouTube, make it work for the better you.",
+    "pod-keller-bathed-in-blessing": {
+      "id": "pod-keller-bathed-in-blessing",
+      "title": "Bathed in Blessing",
+      "creator": "Timothy Keller",
+      "source": "Gospel in Life",
+      "platform": "podcast",
+      "url": "http://podcast.gospelinlife.com/e/bathed-in-blessing-1798136344/",
+      "published": "2026-12-28",
+      "format": "listen",
+      "minutes": 33,
+      "logline": "Tim Keller on Ephesians 1:3 and what it means that you have already been given every spiritual blessing.",
+      "summary": "In the New Testament, blessing is closer to shalom: every joy and benefit the heart longs for. Keller works through four questions: how you get it, what it is, why you can have it, and how you know you have it. Preached at Redeemer in 2011, from his Ephesians series.",
+      "why_you": "A counterweight to year-end striving, and it pairs with the What's Best Next lines you highlighted this week about relying on God, not yourself.",
       "tags": [
-        "attention",
-        "media diet"
+        "faith",
+        "rest"
+      ],
+      "stretch": false,
+      "score": 0.63
+    },
+    "pod-99pi-time-flies": {
+      "id": "pod-99pi-time-flies",
+      "title": "Time Flies",
+      "creator": "99% Invisible (from Falling Tree)",
+      "source": "99% Invisible",
+      "platform": "podcast",
+      "url": "https://99percentinvisible.org/?p=49133",
+      "published": "2026-12-29",
+      "format": "listen",
+      "minutes": 30,
+      "logline": "A couple with more than 700 clocks on their walls try to work out where all their time went.",
+      "summary": "99% Invisible shares an episode from the UK audio studio Falling Tree. Roman and Maz Piekarski live in a Cheshire home covered in clocks, and as they think about the years ahead, neither can explain where the years behind them went. The show notes say no more than that.",
+      "why_you": "Half an hour on time that has nothing to do with productivity, which fits Living Life Backward better than any planner this week.",
+      "tags": [
+        "time",
+        "story"
       ],
       "stretch": true,
-      "score": 0.62,
-      "reader_url": "https://read.readwise.io/read/01may5ae2hz1v5mwcrtw65hexr"
+      "score": 0.6
     }
   },
   "skip": [
     {
-      "text": "\"Karpathy accidentally open-sourced his Software Factory and deleted it 5 minutes later\" threads",
-      "why": "Anonymous account, no link to anything Karpathy posted, and a list of repos as the bait. Nothing to act on.",
-      "url": "https://x.com/0xCodila/status/2137291519581106209"
+      "text": "\"Time to DeClaude\" guides and the #DeClaude pile-on",
+      "why": "The check is off, the data is being deleted, and an app update removes the code. Worth an update, not a weekend moving your agents to another lab.",
+      "url": "https://latent.space/p/ainews-declaude/"
     },
     {
-      "text": "\"Claude 3D Builds will create 1,000 millionaires\"",
-      "why": "3D Builds is real and was in the Dec 23 brief; the millionaire framing is not. Only worth a look if you ever need a physical prop or part.",
-      "url": "https://x.com/gregisenberg/status/2137236965057830913"
+      "text": "Higgsfield's \"comment FILE\" reel about a $2,000,000 AI film playbook",
+      "why": "Comment-for-a-link bait. If you want to see how they work, Hell Grind and its prompts are linked from today's AI media pick.",
+      "url": "https://www.instagram.com/reel/Dhc8zkFRGrO/"
     },
     {
-      "text": "\"Someone tore down Claude Desktop and found a hidden module\" posts",
-      "why": "One unverified teardown thread with no source you can check, spread for clicks. If it matters, Anthropic or a security firm will say so.",
-      "url": "https://x.com/bobopig57/status/2137252920085344457"
+      "text": "\"Claude + Everygen MCP = $10k/month clipping business\"",
+      "why": "Posted by the tool's own account with an income number as the hook. Your clips come from your own shoots, not a clipping farm.",
+      "url": "https://x.com/everygen/status/2137624654550585347"
     }
   ],
   "from_your_library": {
-    "quote": "Ruth, you are like a jar of river water all shaken up. What you need is to sit still long enough that the sediment can settle and the water can become clear.",
-    "book": "Invitation to Solitude and Silence",
-    "author": "Ruth Haley Barton",
+    "quote": "Before you try to increase your willpower, try to decrease the friction in your environment.",
+    "book": "Stop Moderating, Start Eliminating",
+    "author": "Peyton Welch (quoting James Clear)",
     "note": "",
-    "connects_to": "pod-comer-silence-family-life"
+    "connects_to": "pod-hidden-brain-beyond-grit"
   },
   "stats": {
-    "scanned": 101,
+    "scanned": 91,
     "kept": 8,
     "sources": 142
   }

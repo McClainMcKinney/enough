@@ -1,60 +1,68 @@
 {
-  "date": "2026-12-30",
-  "edition": 9,
-  "generated_at": "2026-12-30T06:50:00-05:00",
-  "read_time_min": 8,
-  "headline": "Google's Flow agent can now plan, generate, score and edit a multi-shot video up to 60 seconds in one chat, in early access for AI Ultra.",
+  "date": "2027-01-01",
+  "edition": 11,
+  "generated_at": "2027-01-01T06:40:00-05:00",
+  "read_time_min": 12,
+  "headline": "SpaceX SI shipped Grok 5 on New Year's Eve, and independent testers put it level with Gemini 4 Neon, just behind OpenAI and Anthropic.",
   "brief": [
     {
-      "text": "Google's redesigned Flow agent builds a shot list, generates the shots, adds voiceover and a Lyria soundtrack, animates your exact logo and lets you swap one shot without redoing the rest, for videos up to 60 seconds. It is in early access for eligible Google AI Ultra subscribers on desktop web, with a wider rollout in early 2027.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google blog"
+      "text": "Anthropic says it sent Claude chat, project and artifact titles to Sift, its fraud-checking vendor, from June 2024 to December 2026, plus some page addresses and, in a few cases, phone location. Full chats were not shared. What to do: update the Claude phone app to 1.260709 or later, refresh open Claude tabs and restart Claude Desktop. Engineering head Rahul Patil apologized on NYE and promised privacy principles and a vendor audit.",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "source": "Claude Help Center"
     },
     {
-      "text": "Also in Google's December recap: Nano Banana 3 edits one object without touching the rest of an image, splits images into layers and upscales to 8K. Lyria 4 lets you revise a single verse or stem of a song without starting over.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "source": "Google blog"
+      "text": "Grok 5 is out in beta inside Grok Build. Artificial Analysis scores it equal to Gemini 4 Neon and just behind the best OpenAI and Anthropic models, 25 points above Grok 4.7. SpaceX SI says it is a 1.8 trillion parameter model trained in 11 days.",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "source": "Simon Willison"
     },
     {
-      "text": "In case you missed it: OpenAI's Skydive, out since Dec 14 in the ChatGPT desktop app on Pro plans, watches your screen and clicks and types in your apps while you talk. Simon Willison used it to describe a 3D object out loud and send the model to his printer.",
-      "url": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI"
+      "text": "River, a new lab from xAI co-founder Igor Babuschkin, released River-1-Base as open weights: 2.66 trillion parameters, built by a team of 4 in about 60 days for roughly $7.5M. It is a base model, not a chat model yet, and the license makes any model built on it carry \"River\" in its name.",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "source": "Simon Willison"
     }
   ],
-  "hero": "rd-willison-video-advent-retro",
+  "hero": "x-2138737496834101752",
   "sections": [
     {
       "id": "build",
       "title": "Build with AI",
-      "kicker": "Agents that edit, and which model gets the job",
+      "kicker": "Agents that find the buyer, edit the video and build the idea overnight",
       "items": [
-        "rd-willison-video-advent-retro",
-        "x-2138063611432222945",
-        "yt-zoQIBh8mDkA"
+        "x-2138737496834101752",
+        "yt-8ScnCUftU08",
+        "x-2138565028135735790"
       ]
     },
     {
       "id": "craft",
       "title": "Craft and film",
-      "kicker": "What documentary teaches fiction",
+      "kicker": "The part a better model does not fix",
       "items": [
-        "pod-deakins-kevin-macdonald"
+        "x-2138631388907622773"
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "kicker": "A brand built on a few big ideas",
+      "items": [
+        "rd-dan-koe-introvert-brand"
       ]
     },
     {
       "id": "inner-game",
       "title": "Inner game",
-      "kicker": "Where your attention went this year",
+      "kicker": "Your year starts when your life changes",
       "items": [
-        "rd-marginalian-best-of-2026"
+        "rd-sivers-time-is-personal"
       ]
     },
     {
       "id": "faith",
       "title": "Faith",
-      "kicker": "A plan you cannot fall behind on",
+      "kicker": "Work, time and technology as a Christian",
       "items": [
-        "yt-MYHiIz55khg"
+        "yt-_PzrMh53_Q4"
       ]
     },
     {
@@ -62,237 +70,250 @@
       "title": "Stretch",
       "kicker": "Outside your usual feed, on purpose",
       "items": [
-        "rd-witi-unplayed-records"
+        "rd-witi-elfstedentocht"
       ]
     }
   ],
   "items": {
-    "rd-willison-video-advent-retro": {
-      "id": "rd-willison-video-advent-retro",
-      "title": "Datasette video advent calendar retrospective",
-      "creator": "Simon Willison",
-      "source": "simonwillison.net",
-      "platform": "article",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "x-2138737496834101752": {
+      "id": "x-2138737496834101752",
+      "native_id": "2138737496834101752",
+      "title": "How the smartest GTM Engineer I know runs a fully agentic system for finding & converting customers",
+      "creator": "Alex Lieberman (with Cody Schneider)",
+      "source": "X",
+      "platform": "x",
+      "url": "https://x.com/businessbarista/status/2138737496834101752",
+      "published": "2026-12-31",
+      "format": "read",
+      "minutes": 3,
       "also_on": [
         {
-          "source": "Simon's post on X",
-          "url": "https://x.com/simonw/status/2138008527033835598"
+          "source": "YouTube (full 15-minute episode)",
+          "url": "https://www.youtube.com/watch?v=DlKwwGlX3ek"
         }
       ],
-      "published": "2026-12-29",
-      "format": "read",
-      "minutes": 9,
-      "logline": "Simon Willison made 25 demo videos in December and had Claude Code and Codex edit the last few from one raw take.",
-      "summary": "He records one take and leaves a silent gap before each retry, cleans the audio in Descript, makes subtitles with MacWhisper, then hands the MP4 and the SRT to Claude Code or Codex in one long chat that remembers his notes from earlier edits. GPT-6.3 Astra can hear audio; Opus 5.6 can't, so it reads waveform images and grids of frames instead. He also had Claude turn each video into a transcript page with screenshots, and saved that as a skill anyone can copy.",
-      "why_you": "This is the loop your ai-video-editing skill is after: one chat that keeps your edit notes. His video-to-transcript-page skill could also turn a Chalant cut into a case study page in your own words.",
+      "logline": "Cody Schneider runs sales with Claude Code in six steps, from a ranked list of target companies to ads that reach only those companies.",
+      "summary": "He gives Claude Code a skill file for a ranked target list, has the agent check one data provider after another until it finds the real buyer, and watches for buying signals like hiring, acquisitions and headcount growth. Then the agent uploads the list to Meta as a custom audience, writes script variations so the ads stay fresh, uploads them, and later turns off the losers. One example is a cleaning company in Jacksonville, Florida, found through Google Maps and review speed.",
+      "why_you": "This is lead-finder and Head of Growth as one loop. Steps 2 and 3 are what your lead skill does by hand, and step 4 is the piece you don't have yet for Chalant.",
+      "tags": [
+        "agents",
+        "claude code",
+        "lead gen",
+        "ads"
+      ],
+      "stretch": false,
+      "score": 0.92
+    },
+    "yt-8ScnCUftU08": {
+      "id": "yt-8ScnCUftU08",
+      "title": "The New Way to Win on Social Media in 2027 (with AI)",
+      "creator": "Kallaway",
+      "source": "YouTube",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=8ScnCUftU08",
+      "published": "2026-12-31",
+      "format": "watch",
+      "minutes": 23,
+      "thumbnail": "https://i.ytimg.com/vi/8ScnCUftU08/hqdefault.jpg",
+      "logline": "Kallaway says AI editing finally works for him, and names the four things that made it stop producing slop.",
+      "summary": "His four pieces: one strong base model, reference videos of the style you want, rounds of feedback (he records a Loom on each version), and a plugin for visuals the model can't make. He built a small side-by-side screen comparing Claude's cut, Astra's cut and his own edit, and he says your ability to say what you like is what gets you there in 3 rounds instead of 30. Later parts automate posting, trial reels and lead capture with MCPs. Sponsored by Higgsfield, and its MCP is one of his four pieces.",
+      "why_you": "It lines up with your ai-video-editing skill and Riley Brown from yesterday. The Loom-per-version habit is cheap to try on the next Chalant cut.",
+      "jump_to": [
+        {
+          "t": "2:12",
+          "label": "the four things AI editing needs"
+        },
+        {
+          "t": "4:04",
+          "label": "your feedback is the real currency"
+        },
+        {
+          "t": "5:19",
+          "label": "the three-pane compare screen"
+        },
+        {
+          "t": "16:15",
+          "label": "his ideas engine"
+        }
+      ],
       "tags": [
         "ai video editing",
         "claude code",
-        "codex",
-        "skills"
+        "content"
       ],
       "stretch": false,
-      "score": 0.92,
-      "reader_url": "https://read.readwise.io/read/01mb3a2pvt63qxefd1242psay7"
-    },
-    "x-2138063611432222945": {
-      "id": "x-2138063611432222945",
-      "title": "75 little hacks + tips to improve your use of AI in the new year",
-      "creator": "Claire Vo",
-      "source": "X article",
-      "platform": "x",
-      "url": "https://x.com/clairevo/status/2138063611432222945",
-      "published": "2026-12-30",
-      "format": "read",
-      "minutes": 7,
-      "logline": "Claire Vo's year-end list of 75 AI habits from a year of building AI-native businesses, short enough to skim over one coffee.",
-      "summary": "A grab bag, not an essay. The useful ones: her eval of everyday code changes found Sonnet beat the bigger models; give an agent a time budget the way you would a teammate; fix the inputs instead of the outputs; put everything in skills. Two land close to home: every company brain is a folder of markdown files nobody tests, and morning briefs are not that useful.",
-      "why_you": "Two of her lines poke at your own setup, the shared brain and the Chief of Staff morning brief. Worth ten minutes to decide if you agree.",
-      "tags": [
-        "agents",
-        "skills",
-        "evals"
-      ],
-      "stretch": false,
-      "score": 0.86
-    },
-    "yt-zoQIBh8mDkA": {
-      "id": "yt-zoQIBh8mDkA",
-      "title": "I Tested Sonnet 5.6 vs Opus 5.6: How To Know When to Use Each Model",
-      "creator": "Nate B Jones",
-      "source": "YouTube",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=zoQIBh8mDkA",
-      "also_on": [
-        {
-          "source": "Nate's Substack (test kit)",
-          "url": "https://natesnewsletter.substack.com/p/claude-sonnet-vs-opus-5-6"
-        }
-      ],
-      "published": "2026-12-29",
-      "format": "watch",
-      "minutes": 20,
-      "logline": "Nate B Jones runs Sonnet 5.6 and Opus 5.6 on the same jobs and finds the cheaper model is often the better boss.",
-      "summary": "When Opus wrote the checklist for another model, that checker missed a bug it had caught on its own; Sonnet's plainer, more specific instructions worked better. His rule: if you know what the right answer looks like, give the job to Sonnet; if you only know how it should feel, use Opus. For writing in your voice, a few samples of you talking plus two edits and the reason for each beat tone instructions.",
-      "why_you": "Your routines all run on Opus 5.6 now. His test is a quick way to see which could run on Sonnet, and the voice trick fits your mcclain-voice skill.",
-      "jump_to": [
-        {
-          "t": "0:00",
-          "label": "Opus as boss made the checker worse"
-        },
-        {
-          "t": "5:17",
-          "label": "what he learned: don't sleep on Sonnet"
-        },
-        {
-          "t": "12:46",
-          "label": "the voice test: talking samples plus edits"
-        },
-        {
-          "t": "16:32",
-          "label": "how to pick the model for a job"
-        }
-      ],
-      "tags": [
-        "claude",
-        "models",
-        "orchestration",
-        "voice"
-      ],
-      "stretch": false,
-      "thumbnail": "https://i.ytimg.com/vi/zoQIBh8mDkA/hqdefault.jpg",
       "score": 0.84
     },
-    "pod-deakins-kevin-macdonald": {
-      "id": "pod-deakins-kevin-macdonald",
-      "title": "Kevin Macdonald - Director",
-      "creator": "Roger and James Deakins",
-      "source": "Team Deakins Podcast",
-      "platform": "podcast",
-      "url": "https://teamdeakins.libsyn.com/kevin-macdonald-director",
-      "published": "2026-12-30",
-      "format": "listen",
-      "minutes": 72,
-      "logline": "Director Kevin Macdonald on how documentary work shapes the way he directs fiction, from One Day in September to The Last King of Scotland.",
-      "summary": "They cover his early documentary One Day in September, how he came to direct The Last King of Scotland and worked feedback from the Ugandan crew and locals into the film, casting and prep on The Eagle and How I Live Now, working with cinematographer Anthony Dod Mantle, and the documentaries he still makes. Sponsored by Aputure.",
-      "why_you": "Chalant's work sits between documentary and brand film. Hearing a director who moves between both explain what carries over is your exact craft question.",
+    "x-2138565028135735790": {
+      "id": "x-2138565028135735790",
+      "native_id": "2138565028135735790",
+      "title": "I dreamed it, Claude made it",
+      "creator": "Ethan Mollick",
+      "source": "X",
+      "platform": "x",
+      "url": "https://x.com/emollick/status/2138565028135735790",
+      "published": "2026-12-31",
+      "format": "watch",
+      "minutes": 2,
+      "logline": "Mollick no longer writes down middle-of-the-night ideas; he hands them to Claude and wakes up to a finished version.",
+      "summary": "His example is a map of every human who ever lived, across deep time, built by Claude overnight from one idea. The post is short; the 2-minute video is the result.",
+      "why_you": "You already have agents on the Mac mini that run while you sleep. An \"ideas\" inbox they build from overnight is a small change with a big payoff.",
       "tags": [
-        "directing",
-        "documentary",
-        "film"
+        "agents",
+        "habits"
       ],
       "stretch": false,
-      "score": 0.78
+      "score": 0.7
     },
-    "rd-marginalian-best-of-2026": {
-      "id": "rd-marginalian-best-of-2026",
-      "title": "The Bird in the Heart, the Sea in the Soul, and How to Be More Alive: The Best of The Marginalian 2026",
-      "creator": "Maria Popova",
-      "source": "The Marginalian",
-      "platform": "article",
-      "url": "https://www.themarginalian.org/2026/12/28/best-of-2026/",
-      "published": "2026-12-28",
+    "x-2138631388907622773": {
+      "id": "x-2138631388907622773",
+      "native_id": "2138631388907622773",
+      "title": "better AI models aren't fixing boring videos",
+      "creator": "Biscuit",
+      "source": "X",
+      "platform": "x",
+      "url": "https://x.com/biscuitweb/status/2138631388907622773",
+      "published": "2026-12-31",
       "format": "read",
-      "minutes": 3,
-      "logline": "Maria Popova's best essays of 2026, a reading list on attention, love and how to live knowing you will die.",
-      "summary": "This is an index, not an essay: the list takes a few minutes, and each piece is its own read. Her opening line: what we pay attention to says more about who we are than our bios. Titles that fit your year: How to Be More Alive: The Samurai Guide to Dying Every Day, How to Be a Sea: Albert Camus on Learning to Die and Learning to Live, and Ursula K. Le Guin on the meaning of life.",
-      "why_you": "Living Life Backward got 95 of your highlights this year. The samurai and Camus essays come at the same idea from outside the church.",
+      "minutes": 4,
+      "logline": "A short note on why the AI shot you remember is a kid with a cardboard phone, not the monster above the clouds.",
+      "summary": "Watching Kling's year-end film of six creators, the only shot that stuck with him was the simplest one. His line: a camera never made anyone a director, and the story you pick and the shots you delete are still the whole job. It is a paid partnership with Kling, so read it as an ad with a good point in it; the 3-minute film is attached.",
+      "why_you": "Same idea Zoë Yasemin keeps making: taste is in the choices. Useful framing when a client asks why Chalant still costs what it costs.",
       "tags": [
-        "mortality",
-        "attention",
-        "meaning"
+        "taste",
+        "ai filmmaking",
+        "directing"
       ],
       "stretch": false,
-      "score": 0.66,
-      "reader_url": "https://read.readwise.io/read/01mb3a2rat44fmb7q2ynvq31g7"
+      "score": 0.66
     },
-    "yt-MYHiIz55khg": {
-      "id": "yt-MYHiIz55khg",
-      "title": "The Simplest Bible Reading Plan for 2027",
+    "rd-dan-koe-introvert-brand": {
+      "id": "rd-dan-koe-introvert-brand",
+      "title": "How to build a personal brand as an introvert",
+      "creator": "Dan Koe",
+      "source": "future/proof",
+      "platform": "substack",
+      "url": "https://letters.thedankoe.com/p/how-to-build-a-personal-brand-as",
+      "published": "2026-12-31",
+      "format": "read",
+      "minutes": 14,
+      "logline": "Dan Koe's how-to: find your intellectual signature, pick 5 to 10 big ideas, and write three throwaway drafts before you post one.",
+      "summary": "He asks four questions (who shaped how you think, what life you want people to avoid, what you keep explaining, the one change you help with), then builds a topic tree and seven angles per idea. His advice for beginners is to spend the first phase making people care about you, with your story and what you're building. Daily habit: save ideas, study what's working for 10 minutes, then post one. It includes a plug for his Eden app.",
+      "why_you": "It is a ready worksheet for the personal-brand-strategist questions you've been circling, and Koe is the writer you finish most.",
+      "tags": [
+        "personal brand",
+        "writing"
+      ],
+      "stretch": false,
+      "score": 0.8,
+      "reader_url": "https://read.readwise.io/read/01mb8evqkjh7656rf3b63ceqtk"
+    },
+    "rd-sivers-time-is-personal": {
+      "id": "rd-sivers-time-is-personal",
+      "title": "Nothing changes on January 1st",
+      "creator": "Derek Sivers",
+      "source": "sive.rs",
+      "platform": "article",
+      "url": "https://sive.rs/mny",
+      "published": "2026-12-31",
+      "format": "read",
+      "minutes": 1,
+      "logline": "A one-minute Sivers note for today: your real new year starts when your life changes, not on January 1st.",
+      "summary": "He argues the calendar date is only a coordinator, and the true markers are a move, a new job, a baby, a quit habit or a new project. He ends with one question: when did this year really begin for you?",
+      "why_you": "An easy out from resolution pressure on day one, and it fits the doing-less thread running through your highlights.",
+      "tags": [
+        "new year",
+        "time"
+      ],
+      "stretch": false,
+      "score": 0.68,
+      "reader_url": "https://read.readwise.io/read/01mb8evs2j9q5gj68b3f9qbmk4"
+    },
+    "yt-_PzrMh53_Q4": {
+      "id": "yt-_PzrMh53_Q4",
+      "title": "The 5 Best Books I Read in 2026",
       "creator": "Redeeming Productivity",
       "source": "YouTube",
       "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=MYHiIz55khg",
-      "published": "2026-12-29",
+      "url": "https://www.youtube.com/watch?v=_PzrMh53_Q4",
+      "published": "2026-12-31",
       "format": "watch",
-      "minutes": 8,
-      "logline": "A guilt-free Bible plan for 2027: one New Testament section 30 days in a row, no dates, so you can't fall behind.",
-      "summary": "It is John MacArthur's plan: start with 1 John, read the same section in one sitting for 30 days, then move on, so the New Testament takes about three years. Missed days don't matter because the tracker has no dates. He suggests one printed Bible so you build a mental map of each page, adding an Old Testament chapter a day if you want one, and doing it with your spouse or a small group.",
-      "why_you": "It is the one-thing-at-a-time idea from the What's Best Next pages you highlighted this week, applied to Scripture, with no streak to break.",
+      "minutes": 11,
+      "thumbnail": "https://i.ytimg.com/vi/_PzrMh53_Q4/hqdefault.jpg",
+      "logline": "Five books on faith, work, technology and time, picked while he researched a book on planning your week in light of eternity.",
+      "summary": "The list: Carl Trueman's The Desecration of Man, Gene Edward Veith's God at Work on Luther's idea that every believer has a calling, C. Thi Nguyen's The Score on how metrics narrow attention, Neil Postman's Technopoly, and G. J. Whitrow's Time in History. He opens with a plug for his own book, out August 2027.",
+      "why_you": "God at Work sits right next to What's Best Next and the theology-of-work books you saved, and The Score speaks to anyone running a business on dashboards.",
       "jump_to": [
         {
-          "t": "0:45",
-          "label": "how the plan works"
+          "t": "2:41",
+          "label": "God at Work and vocation"
         },
         {
-          "t": "3:46",
-          "label": "what if you miss a day"
+          "t": "4:32",
+          "label": "The Score and metrics"
         },
         {
-          "t": "4:31",
-          "label": "why one printed Bible"
+          "t": "8:23",
+          "label": "Time in History"
         }
       ],
       "tags": [
         "faith",
-        "bible",
-        "habits"
+        "work",
+        "books"
       ],
       "stretch": false,
-      "thumbnail": "https://i.ytimg.com/vi/MYHiIz55khg/hqdefault.jpg",
-      "score": 0.7
+      "score": 0.62
     },
-    "rd-witi-unplayed-records": {
-      "id": "rd-witi-unplayed-records",
-      "title": "The Unplayed Records Edition",
-      "creator": "Howard Gray",
+    "rd-witi-elfstedentocht": {
+      "id": "rd-witi-elfstedentocht",
+      "title": "The Elfstedentocht Edition",
+      "creator": "Anita Schillhorn van Veen",
       "source": "Why is this interesting?",
       "platform": "substack",
-      "url": "https://whyisthisinteresting.substack.com/p/the-unplayed-records-edition",
-      "published": "2026-12-29",
+      "url": "https://whyisthisinteresting.substack.com/p/the-elfstedentocht-edition-dc8",
+      "published": "2026-12-31",
       "format": "read",
       "minutes": 4,
-      "logline": "Techno DJ Jeff Mills packed records he never played, just to remind him of a feel. A short piece on reminders that work.",
-      "summary": "Mills's record box held only 65 records, yet he gave some slots to albums he would never spin, just to remind himself of a feel while flipping through. Gray ties it to a 2016 study: students reminded by an odd elephant statue on the counter followed through 74% of the time, against 42% without it. Reminders work best when they are unusual and sit right at the moment of action.",
-      "why_you": "A sideways idea for your agents and skills: put an odd, hard-to-miss reminder of your taste right where the work happens, not in a doc nobody opens.",
+      "logline": "The story of a 120-mile Dutch skating race that can only happen when canals freeze six inches deep, and has not run since 1997.",
+      "summary": "Icemasters drill the ice along the route to check it, and once it is declared safe, tens of thousands sign up within 48 hours. It has run only 15 times since 1909. The writer's father skated the 1963 race in the dark from Leeuwarden, and she asks whether 1997 was the last one. A 2022 piece reshared for New Year.",
+      "why_you": "A whole country that stays ready for a thing that may never come. Good fuel for a story angle, and a nice break from AI.",
       "tags": [
-        "music",
-        "behavior",
-        "taste"
+        "culture",
+        "tradition"
       ],
       "stretch": true,
       "score": 0.6,
-      "reader_url": "https://read.readwise.io/read/01mb3a2ss996d3mzfdb6ve8r24"
+      "reader_url": "https://read.readwise.io/read/01mb8evthp9ckdtpaxh99e607x"
     }
   },
   "skip": [
     {
-      "text": "Kling 4.5 \"undisputed king of anime\" threads",
-      "why": "It's the Dec 14 preview. It does top Artificial Analysis, but its text-to-video lead over Meta's Muse Video 2 is inside the margin, and nothing new shipped this week.",
-      "url": "https://x.com/deedydas/status/2137782066439999834"
+      "text": "\"Grok 5 is the greatest AI model ever made\" videos and posts",
+      "why": "Independent scores put it level with Gemini 4 Neon and behind the best from OpenAI and Anthropic. Your Claude setup doesn't need to move this week.",
+      "url": "https://www.youtube.com/watch?v=JDr2R39UYso"
     },
     {
-      "text": "\"The Creator of Claude Code Just Revealed His Secret Workflow\"",
-      "why": "18 minutes reading through Boris Cherny's own tips thread, plus a course pitch. If you want the tips, the original thread is faster.",
-      "url": "https://www.youtube.com/watch?v=e482MEAbCB4"
+      "text": "The 2027 AI predictions threads",
+      "why": "Dozens of lists posted on the same day, none of which changes a tool you use. Check them in December if you want a laugh.",
+      "url": "https://x.com/mardehaym/status/2138667796854894751"
     },
     {
-      "text": "Higgsfield's $500,000 Animation Contest and \"comment GENKAI\" reels",
-      "why": "Comment-to-get-the-link funnels from the same account behind last week's \"comment FILE\" reel. Nothing in them changes a Chalant job.",
-      "url": "https://www.instagram.com/reel/DhjHanaCnWF/"
+      "text": "Higgsfield's \"comment to get the prompts\" reels",
+      "why": "The 53-minute fairytale anime and \"Make a Wish\" posts gate the actual method behind a comment, and Kallaway's video covers the useful part.",
+      "url": "https://www.instagram.com/reel/Dhk6P96C87U/"
     }
   ],
   "from_your_library": {
-    "quote": "A heart attentive to God multiplies neither toil nor words.",
-    "book": "Living Life Backward",
-    "author": "David Gibson (quoting Iain Provan)",
+    "quote": "Some aspects of the business, especially tasks related to service, hospitality, and creativity, should have a human touch. Be intentional, strategic, and selective about what you automate.",
+    "book": "Biblical Business: 7 Unbreakable Laws of Leadership",
+    "author": "Adam Weisner",
     "note": "",
-    "connects_to": "yt-MYHiIz55khg"
+    "connects_to": "x-2138737496834101752"
   },
   "stats": {
-    "scanned": 91,
-    "kept": 7,
+    "scanned": 115,
+    "kept": 8,
     "sources": 142
   }
 }

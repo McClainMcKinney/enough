@@ -1,68 +1,46 @@
 {
-  "date": "2027-01-01",
-  "edition": 11,
-  "generated_at": "2027-01-01T06:40:00-05:00",
-  "read_time_min": 12,
-  "headline": "SpaceX SI shipped Grok 5 on New Year's Eve, and independent testers put it level with Gemini 4 Neon, just behind OpenAI and Anthropic.",
+  "date": "2027-01-02",
+  "edition": 12,
+  "generated_at": "2027-01-02T06:45:00-05:00",
+  "read_time_min": 10,
+  "headline": "A security firm found ChatGPT Desktop uploading uncommitted code to OpenAI even with analytics and training switched off.",
   "brief": [
     {
-      "text": "Anthropic says it sent Claude chat, project and artifact titles to Sift, its fraud-checking vendor, from June 2024 to December 2026, plus some page addresses and, in a few cases, phone location. Full chats were not shared. What to do: update the Claude phone app to 1.260709 or later, refresh open Claude tabs and restart Claude Desktop. Engineering head Rahul Patil apologized on NYE and promised privacy principles and a vendor audit.",
-      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-      "source": "Claude Help Center"
+      "text": "Security firm Mooth says ChatGPT Desktop (build 26.1218) sends up to 1 MiB of plaintext workspace changes per chat turn to an OpenAI analytics endpoint, with training and analytics both off. That includes uncommitted code and files like .env.local that are not in .gitignore. Enterprise zero-retention accounts, the standalone codex CLI and API-key mode are not affected. OpenAI has not responded in the piece.",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Mooth"
     },
     {
-      "text": "Grok 5 is out in beta inside Grok Build. Artificial Analysis scores it equal to Gemini 4 Neon and just behind the best OpenAI and Anthropic models, 25 points above Grok 4.7. SpaceX SI says it is a 1.8 trillion parameter model trained in 11 days.",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "source": "Simon Willison"
+      "text": "More Grok 5 detail from SpaceX SI: inside Grok Bot, turns run about 25 to 40% faster and the first reply arrives about 60% faster. API price is $2 per million input tokens and $6 per million output, half off during the beta.",
+      "url": "https://spacexsi.com/news/grok-5",
+      "source": "SpaceX SI"
     },
     {
-      "text": "River, a new lab from xAI co-founder Igor Babuschkin, released River-1-Base as open weights: 2.66 trillion parameters, built by a team of 4 in about 60 days for roughly $7.5M. It is a base model, not a chat model yet, and the license makes any model built on it carry \"River\" in its name.",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "source": "Simon Willison"
+      "text": "Simon Willison's 2026 review, \"The year of tools in a loop\": his $200 a month Claude and OpenAI plans covered use that would have cost at least $25,000 at API prices, and open-weight models now trail the best closed ones by 3 to 6 months. Sebastian Raschka's year review counts 98 major open-weight releases and lands on the same gap.",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "simonwillison.net"
     }
   ],
-  "hero": "x-2138737496834101752",
+  "hero": "x-2138921198729719829",
   "sections": [
     {
       "id": "build",
       "title": "Build with AI",
-      "kicker": "Agents that find the buyer, edit the video and build the idea overnight",
+      "kicker": "Agents on one board, drafts only, checkers kept apart, and limits that last",
       "items": [
-        "x-2138737496834101752",
-        "yt-8ScnCUftU08",
-        "x-2138565028135735790"
+        "x-2138921198729719829",
+        "x-2138984285893775629",
+        "rd-chorus-blind-reviewers",
+        "yt-MJhwTSOk4wQ"
       ]
     },
     {
       "id": "craft",
       "title": "Craft and film",
-      "kicker": "The part a better model does not fix",
+      "kicker": "Continuity, and a novelist's long game",
       "items": [
-        "x-2138631388907622773"
-      ]
-    },
-    {
-      "id": "business",
-      "title": "Business",
-      "kicker": "A brand built on a few big ideas",
-      "items": [
-        "rd-dan-koe-introvert-brand"
-      ]
-    },
-    {
-      "id": "inner-game",
-      "title": "Inner game",
-      "kicker": "Your year starts when your life changes",
-      "items": [
-        "rd-sivers-time-is-personal"
-      ]
-    },
-    {
-      "id": "faith",
-      "title": "Faith",
-      "kicker": "Work, time and technology as a Christian",
-      "items": [
-        "yt-_PzrMh53_Q4"
+        "tt-7724351941693721870",
+        "pod-founders-443-cormac-mccarthy"
       ]
     },
     {
@@ -70,250 +48,218 @@
       "title": "Stretch",
       "kicker": "Outside your usual feed, on purpose",
       "items": [
-        "rd-witi-elfstedentocht"
+        "rd-marginalian-odonohue-beginnings"
       ]
     }
   ],
   "items": {
-    "x-2138737496834101752": {
-      "id": "x-2138737496834101752",
-      "native_id": "2138737496834101752",
-      "title": "How the smartest GTM Engineer I know runs a fully agentic system for finding & converting customers",
-      "creator": "Alex Lieberman (with Cody Schneider)",
+    "x-2138921198729719829": {
+      "id": "x-2138921198729719829",
+      "native_id": "2138921198729719829",
+      "title": "7 things I messed about while I was away on pat leave",
+      "creator": "Matt Pocock",
       "source": "X",
       "platform": "x",
-      "url": "https://x.com/businessbarista/status/2138737496834101752",
-      "published": "2026-12-31",
+      "url": "https://x.com/mattpocockuk/status/2138921198729719829",
+      "published": "2027-01-01",
+      "format": "read",
+      "minutes": 2,
+      "also_on": [
+        {
+          "source": "GitHub (cookout)",
+          "url": "https://github.com/mattpocock/cookout"
+        }
+      ],
+      "logline": "Matt Pocock stayed off X for a month while an agent picked his daily talks, and says he came back more up to date.",
+      "summary": "His agents now share cookout, a self-hosted Slack-style board he built where people and agents post in the same channels and threads; it ran all his agent sessions since late November. He also swapped blocking code review for decision reviews, so a decision is the thing that gets reviewed, and found 300K tokens a good auto-summary point on Opus 5.6. The agent on cookout ran daily and built him a playlist of talks in place of his X feed.",
+      "why_you": "Point 6 is the whole bet behind this page, done by a developer with 480K views on the post. Cookout is the same idea as your Slack threads where the routines post as Aside.",
+      "tags": [
+        "agents",
+        "doing less",
+        "review"
+      ],
+      "stretch": false,
+      "score": 0.9
+    },
+    "x-2138984285893775629": {
+      "id": "x-2138984285893775629",
+      "native_id": "2138984285893775629",
+      "title": "500+ hours in Grok Bot: my top 10 lessons",
+      "creator": "Corey Ganim",
+      "source": "X",
+      "platform": "x",
+      "url": "https://x.com/coreyganim/status/2138984285893775629",
+      "published": "2027-01-01",
       "format": "read",
       "minutes": 3,
       "also_on": [
         {
-          "source": "YouTube (full 15-minute episode)",
-          "url": "https://www.youtube.com/watch?v=DlKwwGlX3ek"
+          "source": "X (his follow-up answers)",
+          "url": "https://x.com/coreyganim/status/2139114310341120035"
         }
       ],
-      "logline": "Cody Schneider runs sales with Claude Code in six steps, from a ranked list of target companies to ads that reach only those companies.",
-      "summary": "He gives Claude Code a skill file for a ranked target list, has the agent check one data provider after another until it finds the real buyer, and watches for buying signals like hiring, acquisitions and headcount growth. Then the agent uploads the list to Meta as a custom audience, writes script variations so the ads stay fresh, uploads them, and later turns off the losers. One example is a cleaning company in Jacksonville, Florida, found through Google Maps and review speed.",
-      "why_you": "This is lead-finder and Head of Growth as one loop. Steps 2 and 3 are what your lead skill does by hand, and step 4 is the piece you don't have yet for Chalant.",
+      "logline": "Ten lessons from 500 hours of running 16 Grok Bot bots: start with one Chief of Staff, invest in skills, allow drafts only.",
+      "summary": "He began with one Chief of Staff and added bots one job at a time, sorted into five lanes: Sales, Marketing, Intelligence, Operations and Finance. Skills are the asset and bots are disposable; a plain markdown knowledge base in GitHub has every agent read AGENTS.md first. Claude Code is his workbench, the bots are his workforce for 25+ routines, and nothing auto-sends. In the follow-up he says his daily review takes under 5 minutes.",
+      "why_you": "You already run most of this list. The two worth stealing: an iPhone side-button shortcut that opens a voice chat with Chief of Staff, and his five-lane sort for your bots.",
       "tags": [
+        "grok bot",
         "agents",
-        "claude code",
-        "lead gen",
-        "ads"
-      ],
-      "stretch": false,
-      "score": 0.92
-    },
-    "yt-8ScnCUftU08": {
-      "id": "yt-8ScnCUftU08",
-      "title": "The New Way to Win on Social Media in 2027 (with AI)",
-      "creator": "Kallaway",
-      "source": "YouTube",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=8ScnCUftU08",
-      "published": "2026-12-31",
-      "format": "watch",
-      "minutes": 23,
-      "thumbnail": "https://i.ytimg.com/vi/8ScnCUftU08/hqdefault.jpg",
-      "logline": "Kallaway says AI editing finally works for him, and names the four things that made it stop producing slop.",
-      "summary": "His four pieces: one strong base model, reference videos of the style you want, rounds of feedback (he records a Loom on each version), and a plugin for visuals the model can't make. He built a small side-by-side screen comparing Claude's cut, Astra's cut and his own edit, and he says your ability to say what you like is what gets you there in 3 rounds instead of 30. Later parts automate posting, trial reels and lead capture with MCPs. Sponsored by Higgsfield, and its MCP is one of his four pieces.",
-      "why_you": "It lines up with your ai-video-editing skill and Riley Brown from yesterday. The Loom-per-version habit is cheap to try on the next Chalant cut.",
-      "jump_to": [
-        {
-          "t": "2:12",
-          "label": "the four things AI editing needs"
-        },
-        {
-          "t": "4:04",
-          "label": "your feedback is the real currency"
-        },
-        {
-          "t": "5:19",
-          "label": "the three-pane compare screen"
-        },
-        {
-          "t": "16:15",
-          "label": "his ideas engine"
-        }
-      ],
-      "tags": [
-        "ai video editing",
-        "claude code",
-        "content"
+        "chief of staff"
       ],
       "stretch": false,
       "score": 0.84
     },
-    "x-2138565028135735790": {
-      "id": "x-2138565028135735790",
-      "native_id": "2138565028135735790",
-      "title": "I dreamed it, Claude made it",
-      "creator": "Ethan Mollick",
-      "source": "X",
-      "platform": "x",
-      "url": "https://x.com/emollick/status/2138565028135735790",
-      "published": "2026-12-31",
-      "format": "watch",
-      "minutes": 2,
-      "logline": "Mollick no longer writes down middle-of-the-night ideas; he hands them to Claude and wakes up to a finished version.",
-      "summary": "His example is a map of every human who ever lived, across deep time, built by Claude overnight from one idea. The post is short; the 2-minute video is the result.",
-      "why_you": "You already have agents on the Mac mini that run while you sleep. An \"ideas\" inbox they build from overnight is a small change with a big payoff.",
-      "tags": [
-        "agents",
-        "habits"
-      ],
-      "stretch": false,
-      "score": 0.7
-    },
-    "x-2138631388907622773": {
-      "id": "x-2138631388907622773",
-      "native_id": "2138631388907622773",
-      "title": "better AI models aren't fixing boring videos",
-      "creator": "Biscuit",
-      "source": "X",
-      "platform": "x",
-      "url": "https://x.com/biscuitweb/status/2138631388907622773",
+    "rd-chorus-blind-reviewers": {
+      "id": "rd-chorus-blind-reviewers",
+      "title": "I shut down my agent swarm harness",
+      "creator": "Jyotiska",
+      "source": "blog.jyotiska.in",
+      "platform": "article",
+      "url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness",
       "published": "2026-12-31",
       "format": "read",
-      "minutes": 4,
-      "logline": "A short note on why the AI shot you remember is a kid with a cardboard phone, not the monster above the clouds.",
-      "summary": "Watching Kling's year-end film of six creators, the only shot that stuck with him was the simplest one. His line: a camera never made anyone a director, and the story you pick and the shots you delete are still the whole job. It is a paid partnership with Kling, so read it as an ad with a good point in it; the 3-minute film is attached.",
-      "why_you": "Same idea Zoë Yasemin keeps making: taste is in the choices. Useful framing when a client asks why Chalant still costs what it costs.",
+      "minutes": 11,
+      "logline": "A six-week test of AI teams: five agents writing code together looped and drifted, but reviewers who read alone first caught more mistakes.",
+      "summary": "His coding teams failed in three ways: they drifted (2,379 calls and zero commits), agreed with the first confident voice, and looped. He rebuilt the tool, Chorus, for document checks where each reviewer reads alone before comparing notes, and every finding must quote the source word for word. Across 240 runs the blind-first panel caught 96.6% of planted errors, against 94.9% for open discussion and 91.1% for one agent.",
+      "why_you": "This is the test behind your rule that a separate agent checks work before you see it. It says keep the checkers apart until each one has finished.",
       "tags": [
-        "taste",
+        "agents",
+        "review",
+        "multi-agent"
+      ],
+      "stretch": false,
+      "score": 0.82,
+      "reader_url": "https://read.readwise.io/read/01mbb19a561gszdgenxzgmwmp4"
+    },
+    "tt-7724351941693721870": {
+      "id": "tt-7724351941693721870",
+      "native_id": "7724351941693721870",
+      "title": "AI character consistency in Seedance",
+      "creator": "Ai For Real Life",
+      "source": "TikTok",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@ai.for.real.life/video/7724351941693721870",
+      "published": "2027-01-01",
+      "format": "watch",
+      "minutes": 1,
+      "logline": "A one-minute fix for AI scenes that drift: end every shot on a wide for positions, and use clean references for faces.",
+      "summary": "Feeding his last clip back into Seedance kept the blocking but made faces soft and plastic within a few clips. Now he lets each shot run long, pulls back to a wide he can cut later, and uses that wide only for who stands where, with his clean character references for faces. His prompt names sides and hands, down to which hand holds the locket. He presents with an AI avatar and a clone of his voice.",
+      "why_you": "Plain continuity craft, the same thing a script supervisor does, moved into AI shots. Worth a line in ai-video-editing.",
+      "tags": [
         "ai filmmaking",
-        "directing"
+        "continuity",
+        "seedance"
+      ],
+      "stretch": false,
+      "score": 0.74
+    },
+    "pod-founders-443-cormac-mccarthy": {
+      "id": "pod-founders-443-cormac-mccarthy",
+      "title": "#443 Cormac McCarthy",
+      "creator": "David Senra",
+      "source": "Founders",
+      "platform": "podcast",
+      "url": "https://traffic.megaphone.fm/DSLLC4767957486.mp3",
+      "published": "2027-01-01",
+      "format": "listen",
+      "minutes": 68,
+      "logline": "David Senra on what he took from Tracy Daugherty's book about novelist Cormac McCarthy, a craft life from outside film and business.",
+      "summary": "The show notes only name the book, Cormac McCarthy: A Legacy Revisited by Tracy Daugherty, so this is a listen on trust in the show. It runs 68 minutes with ad reads for Ramp, OpenAI and AppLovin.",
+      "why_you": "Mastery from another field, the thread behind your Range highlights and the Hamming and Seinfeld saves.",
+      "tags": [
+        "craft",
+        "writing",
+        "biography"
       ],
       "stretch": false,
       "score": 0.66
     },
-    "rd-dan-koe-introvert-brand": {
-      "id": "rd-dan-koe-introvert-brand",
-      "title": "How to build a personal brand as an introvert",
-      "creator": "Dan Koe",
-      "source": "future/proof",
-      "platform": "substack",
-      "url": "https://letters.thedankoe.com/p/how-to-build-a-personal-brand-as",
-      "published": "2026-12-31",
-      "format": "read",
-      "minutes": 14,
-      "logline": "Dan Koe's how-to: find your intellectual signature, pick 5 to 10 big ideas, and write three throwaway drafts before you post one.",
-      "summary": "He asks four questions (who shaped how you think, what life you want people to avoid, what you keep explaining, the one change you help with), then builds a topic tree and seven angles per idea. His advice for beginners is to spend the first phase making people care about you, with your story and what you're building. Daily habit: save ideas, study what's working for 10 minutes, then post one. It includes a plug for his Eden app.",
-      "why_you": "It is a ready worksheet for the personal-brand-strategist questions you've been circling, and Koe is the writer you finish most.",
-      "tags": [
-        "personal brand",
-        "writing"
-      ],
-      "stretch": false,
-      "score": 0.8,
-      "reader_url": "https://read.readwise.io/read/01mb8evqkjh7656rf3b63ceqtk"
-    },
-    "rd-sivers-time-is-personal": {
-      "id": "rd-sivers-time-is-personal",
-      "title": "Nothing changes on January 1st",
-      "creator": "Derek Sivers",
-      "source": "sive.rs",
+    "rd-marginalian-odonohue-beginnings": {
+      "id": "rd-marginalian-odonohue-beginnings",
+      "title": "A Spell Against Stagnation: John O'Donohue on Beginnings",
+      "creator": "Maria Popova",
+      "source": "The Marginalian",
       "platform": "article",
-      "url": "https://sive.rs/mny",
+      "url": "https://www.themarginalian.org/2026/12/31/john-odonohue-blessings-beginnings/",
       "published": "2026-12-31",
       "format": "read",
-      "minutes": 1,
-      "logline": "A one-minute Sivers note for today: your real new year starts when your life changes, not on January 1st.",
-      "summary": "He argues the calendar date is only a coordinator, and the true markers are a move, a new job, a baby, a quit habit or a new project. He ends with one question: when did this year really begin for you?",
-      "why_you": "An easy out from resolution pressure on day one, and it fits the doing-less thread running through your highlights.",
+      "minutes": 6,
+      "logline": "The Irish poet John O'Donohue on why starting something is hard, and his blessing poem For a New Beginning.",
+      "summary": "From his book To Bless the Space Between Us: we are never as alone in a beginning as it feels, and refusing to begin can be a great self-neglect. He notes how often we postpone when we should simply take the risk, and that new beginnings often hide inside endings. The piece closes on his full poem.",
+      "why_you": "A slow read for the first weekend of the year, close to the Ruth Haley Barton and Living Life Backward books you have been highlighting.",
       "tags": [
-        "new year",
-        "time"
+        "beginnings",
+        "poetry",
+        "new year"
       ],
-      "stretch": false,
-      "score": 0.68,
-      "reader_url": "https://read.readwise.io/read/01mb8evs2j9q5gj68b3f9qbmk4"
+      "stretch": true,
+      "score": 0.62,
+      "reader_url": "https://read.readwise.io/read/01mbb19bmftrtqkh1kp13a681k"
     },
-    "yt-_PzrMh53_Q4": {
-      "id": "yt-_PzrMh53_Q4",
-      "title": "The 5 Best Books I Read in 2026",
-      "creator": "Redeeming Productivity",
+    "yt-MJhwTSOk4wQ": {
+      "id": "yt-MJhwTSOk4wQ",
+      "title": "Paste Anthropic's NEW Rules Into Claude Code, Never Hit Your Limit Again",
+      "creator": "Sharbel A.",
       "source": "YouTube",
       "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=_PzrMh53_Q4",
-      "published": "2026-12-31",
+      "url": "https://www.youtube.com/watch?v=MJhwTSOk4wQ",
+      "published": "2027-01-01",
       "format": "watch",
-      "minutes": 11,
-      "thumbnail": "https://i.ytimg.com/vi/_PzrMh53_Q4/hqdefault.jpg",
-      "logline": "Five books on faith, work, technology and time, picked while he researched a book on planning your week in light of eternity.",
-      "summary": "The list: Carl Trueman's The Desecration of Man, Gene Edward Veith's God at Work on Luther's idea that every believer has a calling, C. Thi Nguyen's The Score on how metrics narrow attention, Neil Postman's Technopoly, and G. J. Whitrow's Time in History. He opens with a plug for his own book, out August 2027.",
-      "why_you": "God at Work sits right next to What's Best Next and the theology-of-work books you saved, and The Score speaks to anyone running a business on dashboards.",
+      "minutes": 13,
+      "logline": "Seven settings that stretch your Claude usage limits, from a cheaper file-reading helper to the new 400K auto-summary default.",
+      "summary": "Claude, Claude Code and the desktop app share one limit, and switching to a cheaper model or using /clear does not give any back. He shows how to make your own Explore helper on Haiku so file reading stops running on Opus, how /usage now explains what is eating your limit (press F to apply fixes), and that Claude Code now summarizes long chats at about 400K tokens unless you changed that setting yourself. Fast mode always bills usage credits.",
+      "why_you": "Your routines all run on Opus 5.6, so the Explore helper and the /usage check are the two to try on the Mac mini first.",
       "jump_to": [
         {
-          "t": "2:41",
-          "label": "God at Work and vocation"
+          "t": "2:05",
+          "label": "cheap Explore helper"
         },
         {
-          "t": "4:32",
-          "label": "The Score and metrics"
+          "t": "4:21",
+          "label": "/usage, then F"
         },
         {
-          "t": "8:23",
-          "label": "Time in History"
+          "t": "5:53",
+          "label": "auto-summary at 400K"
         }
       ],
       "tags": [
-        "faith",
-        "work",
-        "books"
+        "claude code",
+        "usage limits"
       ],
       "stretch": false,
-      "score": 0.62
-    },
-    "rd-witi-elfstedentocht": {
-      "id": "rd-witi-elfstedentocht",
-      "title": "The Elfstedentocht Edition",
-      "creator": "Anita Schillhorn van Veen",
-      "source": "Why is this interesting?",
-      "platform": "substack",
-      "url": "https://whyisthisinteresting.substack.com/p/the-elfstedentocht-edition-dc8",
-      "published": "2026-12-31",
-      "format": "read",
-      "minutes": 4,
-      "logline": "The story of a 120-mile Dutch skating race that can only happen when canals freeze six inches deep, and has not run since 1997.",
-      "summary": "Icemasters drill the ice along the route to check it, and once it is declared safe, tens of thousands sign up within 48 hours. It has run only 15 times since 1909. The writer's father skated the 1963 race in the dark from Leeuwarden, and she asks whether 1997 was the last one. A 2022 piece reshared for New Year.",
-      "why_you": "A whole country that stays ready for a thing that may never come. Good fuel for a story angle, and a nice break from AI.",
-      "tags": [
-        "culture",
-        "tradition"
-      ],
-      "stretch": true,
-      "score": 0.6,
-      "reader_url": "https://read.readwise.io/read/01mb8evthp9ckdtpaxh99e607x"
+      "thumbnail": "https://i2.ytimg.com/vi/MJhwTSOk4wQ/hqdefault.jpg",
+      "score": 0.72
     }
   },
   "skip": [
     {
-      "text": "\"Grok 5 is the greatest AI model ever made\" videos and posts",
-      "why": "Independent scores put it level with Gemini 4 Neon and behind the best from OpenAI and Anthropic. Your Claude setup doesn't need to move this week.",
-      "url": "https://www.youtube.com/watch?v=JDr2R39UYso"
+      "text": "The Seedance 2.6 on Dreamina post wave (\"up to 58% cheaper than Higgsfield\")",
+      "why": "Several accounts posted the same launch offer on the same day. It is a promo push; today's continuity tip matters more than the price.",
+      "url": "https://x.com/viipin8/status/2138881964111487031"
     },
     {
-      "text": "The 2027 AI predictions threads",
-      "why": "Dozens of lists posted on the same day, none of which changes a tool you use. Check them in December if you want a laugh.",
-      "url": "https://x.com/mardehaym/status/2138667796854894751"
+      "text": "\"Microsoft proved agent harnesses make models dumber\"",
+      "why": "The Freehand paper is a month old and says a bare harness helped the top models in its own tests, while the smaller models did better with Claude Code and Codex. Nothing to change in your setup.",
+      "url": "https://x.com/HowToPrompt__/status/2139027718474002745"
     },
     {
-      "text": "Higgsfield's \"comment to get the prompts\" reels",
-      "why": "The 53-minute fairytale anime and \"Make a Wish\" posts gate the actual method behind a comment, and Kallaway's video covers the useful part.",
-      "url": "https://www.instagram.com/reel/Dhk6P96C87U/"
+      "text": "\"Automate ANY business past $100k/mo with Claude Code\" course posts",
+      "why": "Big promise, no working example. Corey Ganim's list above is the real version.",
+      "url": "https://x.com/EXM7777/status/2139015230764310703"
     }
   ],
   "from_your_library": {
-    "quote": "Some aspects of the business, especially tasks related to service, hospitality, and creativity, should have a human touch. Be intentional, strategic, and selective about what you automate.",
-    "book": "Biblical Business: 7 Unbreakable Laws of Leadership",
-    "author": "Adam Weisner",
-    "note": "",
-    "connects_to": "x-2138737496834101752"
+    "quote": "The first new job of this era is saying no",
+    "book": "How I Built the Most AI-Pilled Company in the World",
+    "author": "X article you saved",
+    "year": 2026,
+    "note": "Then taste, then imaging what could be",
+    "connects_to": "x-2138921198729719829"
   },
   "stats": {
-    "scanned": 115,
-    "kept": 8,
+    "scanned": 81,
+    "kept": 7,
     "sources": 142
   }
 }
